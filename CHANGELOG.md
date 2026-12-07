@@ -9,6 +9,8 @@
   (la prima volta in un progetto e prima di un handoff), §10–§13 in `regole/altri-usi.md`.
   Stessa cosa nell'edizione inglese (`rules/dwarves-skills.md`, `rules/memory.md`, `rules/other-uses.md`).
   `SKILL.md` passa da circa 30.000 a circa 16.500 caratteri.
+- **`CONSUMO.md`** (in inglese `CONSUMPTION.md`) dentro la skill, quindi anche nello zip: quanti token costa
+  ogni parte, file per file, e come spendere meno.
 - Esce: niente. Resta: ruoli, fasce, catena di controllo, regole; i numeri dei paragrafi non cambiano.
 
 ## 1.15.0 — 6 dicembre 2026

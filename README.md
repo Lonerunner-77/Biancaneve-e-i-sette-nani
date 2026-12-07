@@ -202,7 +202,7 @@ BIANCANEVE:  Referto unico
 
 > La repository è pubblica, ma la skill non è open source: la licenza è proprietaria (vedi
 > «Licenza»). L'uso personale è gratuito; non è permesso ridistribuire, pubblicare o vendere la
-> skill, nemmeno modificata. Dentro ogni zip c'è un `LEGGIMI.md` con le istruzioni e la licenza.
+> skill, nemmeno modificata. Dentro ogni zip c'è un `LEGGIMI.md` con le istruzioni e la licenza, e in quello della skill un `CONSUMO.md` con quanti token costa.
 
 ### 1. Claude Code — come plugin (consigliato)
 
@@ -301,7 +301,8 @@ lingua in cui scrivi.
 ```
 skills/biancaneve-e-i-sette-nani/   ← edizione italiana, la fonte
 en/                                 ← edizione inglese: skill, agenti e manifest, stessa struttura
-  SKILL.md                          ← le regole: ruoli, catena, fasce, cappelli, memoria
+  SKILL.md                          ← il nucleo: ruoli, catena, fasce, cappelli
+  CONSUMO.md                        ← quanti token costa, file per file, e come spendere meno
   schede/                           ← una scheda per ruolo
   modelli/                          ← mandato, referto, handoff, file della memoria
   regole/                           ← scrittura chiara, principi di Karpathy, certezza, nani di guardia,

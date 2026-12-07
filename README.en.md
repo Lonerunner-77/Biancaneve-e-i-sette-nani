@@ -216,7 +216,8 @@ SNOW WHITE:  Single report
 > The repository is public, but the skill is not open source: the license is proprietary (see
 > «License»). Personal use is free; redistributing, publishing or selling the skill, modified or
 > not, is not allowed. Inside each zip there is a `README.md` (`LEGGIMI.md` in the Italian zips) with the
-> instructions and the license.
+> instructions and the license, and the skill's zip also has a `CONSUMPTION.md` (`CONSUMO.md` in
+> Italian) with how many tokens it costs.
 
 ### 1. Claude Code — as a plugin (recommended)
 
@@ -317,7 +318,8 @@ edition in Italian.
 ```
 skills/biancaneve-e-i-sette-nani/          ← Italian edition, the source
 en/skills/snow-white-and-the-seven-dwarfs/ ← English edition, the same rules
-  SKILL.md                                 ← the rules: roles, chain, tiers, hats, memory
+  SKILL.md                                 ← the core: roles, chain, tiers, hats
+  CONSUMPTION.md                           ← how many tokens it costs, file by file, and how to spend less
   cards/                                   ← one card per role
   templates/                               ← brief, report, handoff, memory files
   rules/                                   ← clear writing, Karpathy's principles, certainty, on watch,
