@@ -149,9 +149,7 @@ Implementing against outdated or incorrect API documentation causes bugs that ar
 
 ### Execution policy
 
-- ~~Runtime effort inherits from the parent Claude Code session; no bundled agent frontmatter pins an effort override.~~ [removed for the dwarves: `model: sonnet` from the agent frontmatter, a plugin setting.]
-- ~~Behavioral effort guidance: medium (find the answer, cite the source).~~
-  [SUPERSEDED for the dwarves: effort follows the tier, see «How SNEEZY uses it».]
+- [removed for the dwarves: the plugin's effort settings (`model: sonnet`, effort «medium»). Effort follows the tier, see «How SNEEZY uses it».]
 - Quick lookups [dwarves: light tier, replaces «haiku tier»]: 1-2 searches, direct answer with one source URL.
 - Comprehensive research [dwarves: medium and full tier, replaces «sonnet tier»]: multiple sources, synthesis, conflict resolution.
 - Stop when the question is answered with cited sources.

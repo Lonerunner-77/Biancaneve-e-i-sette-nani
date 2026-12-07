@@ -1,7 +1,7 @@
 {
   "name": "nani-strumenti",
-  "version": "1.1.2",
-  "description": "Una skill con undici strumenti per la squadra «Biancaneve e i sette nani», dieci derivati da oh-my-claudecode (MIT) e uno per leggere i siti con Firecrawl. Non è precaricata: si apre solo quando la chiede un nano, che legge solo il file del suo strumento.",
+  "version": "1.2.0",
+  "description": "Una skill con undici strumenti per la squadra «Biancaneve e i sette nani», dieci derivati da oh-my-claudecode (MIT) e uno per leggere i siti con Firecrawl. Consigliata, non precaricata: si apre solo quando la chiede un nano, che legge solo il file del suo strumento.",
   "author": {
     "name": "Lonerunner-77"
   },

@@ -1,6 +1,6 @@
 # Quanto consuma la skill
 
-_Misure della versione 1.17.0 (7 dicembre 2026). I caratteri sono contati sui file; i token sono una
+_Misure della versione 1.18.0 (7 dicembre 2026). I caratteri sono contati sui file; i token sono una
 **stima** (in italiano circa un token ogni 3–3,5 caratteri), non una misura. Per la misura esatta: in
 Claude Code il comando `/context`, prima e dopo «ATTIVA I nani»._
 
@@ -9,7 +9,7 @@ Claude Code il comando `/context`, prima e dopo «ATTIVA I nani»._
 | Quando | Cosa entra nel contesto | Token (stima) |
 |---|---|---|
 | La skill è installata ma non la usi | Solo la descrizione (878 caratteri) | 250–300 a conversazione |
-| Dici «ATTIVA I nani» | `SKILL.md` (16.457 caratteri) | 4.700–5.500 |
+| Dici «ATTIVA I nani» | `SKILL.md` (16.591 caratteri) | 4.700–5.500 |
 | Prima volta in un progetto | + `regole/memoria.md` e il modello `CLAUDE-progetto-nani.md` | + 3.100–3.600 |
 | Parte un nano (Claude Code, agenti veri) | La sua scheda, **nel contesto del nano**, non in quello principale | 1.500–3.800 per nano |
 | In una chat senza agenti (claude.ai) | Le schede dei nani che BIANCANEVE interpreta | 1.500–3.800 per scheda |
@@ -24,7 +24,7 @@ mandato e referto. Il resto sta in file che si leggono **solo quando servono**:
 | File | Caratteri | Token (stima) | Chi lo legge, e quando |
 |---|---:|---:|---|
 | `regole/skill-dei-nani.md` | 6.016 | 1.700–2.000 | EOLO prima di ogni lavoro; BIANCANEVE quando scrive un mandato |
-| `regole/skill-eolo.md` | 8.194 | 2.300–2.700 | Solo EOLO, solo quando serve: skill fuori elenco e le loro condizioni |
+| `regole/skill-eolo.md` | 5.079 | 1.500–1.700 | Solo EOLO, solo quando serve: skill fuori elenco e le loro condizioni |
 | `regole/memoria.md` | 6.592 | 1.900–2.200 | BIANCANEVE la prima volta in un progetto e prima di un handoff |
 | `regole/altri-usi.md` | 3.110 | 900–1.050 | Fuori dal codice, «nani in persona», progetto nuovo |
 | `regole/di-guardia.md` | 6.981 | 2.000–2.300 | Solo nei giri «di guardia» |
@@ -49,9 +49,9 @@ mandato e referto. Il resto sta in file che si leggono **solo quando servono**:
 Con gli agenti veri (Claude Code) ogni scheda resta nel contesto del suo nano, più le skill precaricate
 della scheda; nel contesto principale torna solo il referto.
 
-## `nani-strumenti` (facoltativa)
+## `nani-strumenti` (consigliata)
 
-Non è precaricata. Quando un nano la apre entra `SKILL.md` (5.582 caratteri, 1.600–1.900 token), poi
+Non è precaricata. Quando un nano la apre entra `SKILL.md` (5.754 caratteri, 1.600–1.900 token), poi
 **solo il file dello strumento** che serve: da 5.025 a 21.765 caratteri (1.400–7.300 token).
 
 ## Come spendere meno

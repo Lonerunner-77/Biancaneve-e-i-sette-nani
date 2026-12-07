@@ -149,9 +149,7 @@ Implementing against outdated or incorrect API documentation causes bugs that ar
 
 ### Execution policy
 
-- ~~Runtime effort inherits from the parent Claude Code session; no bundled agent frontmatter pins an effort override.~~ [rimosso per i nani: `model: sonnet` from the agent frontmatter, a plugin setting.]
-- ~~Behavioral effort guidance: medium (find the answer, cite the source).~~
-  [SUPERATO per i nani: lo sforzo segue la fascia, vedi «Come la usa EOLO».]
+- [rimosso per i nani: the effort settings of the plugin (`model: sonnet`, effort «medium»). Lo sforzo segue la fascia, vedi «Come la usa EOLO».]
 - Quick lookups [nani: fascia leggera, replaces «haiku tier»]: 1-2 searches, direct answer with one source URL.
 - Comprehensive research [nani: fascia media and piena, replaces «sonnet tier»]: multiple sources, synthesis, conflict resolution.
 - Stop when the question is answered with cited sources.

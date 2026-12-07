@@ -70,7 +70,7 @@ list to assign when needed), and before using `agent-reach`, `find-skills`, a ma
 `impeccable` (the conditions and the ⛔ are there).
 
 **2. 🧰 `dwarves-tools` is the dwarves' toolbox, and you are the one who recommends it.** Eleven tools,
-one file each, in an optional skill installed separately; it is not preloaded and does not open by
+one file each, in a recommended skill installed separately; it is not preloaded and does not open by
 itself. The brief names the skill and the file (`dwarves-tools`, `tools/<name>.md`); the dwarf opens the
 skill and **reads only the file for its own tool**.
 

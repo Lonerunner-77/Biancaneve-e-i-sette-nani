@@ -18,12 +18,12 @@
     {
       "name": "nani-strumenti",
       "source": "./strumenti",
-      "description": "Una skill facoltativa con undici strumenti per i nani, dieci derivati da oh-my-claudecode (MIT): verifica, sicurezza, prove, semplificazione, conflitti fra rami, lettura dei siti con Firecrawl. Si apre solo quando la chiede un nano."
+      "description": "Una skill consigliata con undici strumenti per i nani, dieci derivati da oh-my-claudecode (MIT): verifica, sicurezza, prove, semplificazione, conflitti fra rami, lettura dei siti con Firecrawl. Si apre solo quando la chiede un nano."
     },
     {
       "name": "dwarves-tools",
       "source": "./en/tools",
-      "description": "English edition of nani-strumenti: eleven optional tools for the dwarves (checking evidence, read-only security, tests, simplification, branch conflicts, reading websites with Firecrawl). Opens only when a dwarf asks for it."
+      "description": "English edition of nani-strumenti: eleven recommended tools for the dwarves (checking evidence, read-only security, tests, simplification, branch conflicts, reading websites with Firecrawl). Opens only when a dwarf asks for it."
     }
   ]
 }

@@ -171,19 +171,7 @@ Act as a code simplification specialist focused on enhancing code clarity, consi
 
 ### Output Format
 
-[dwarves: SUPERSEDED by the format in the «How he reports» section. Mapping: Files Simplified = Simplified; Skipped = Left as is; Verification = Verification.]
-
-    ## Files Simplified
-    - `path/to/file:line`: [brief description of changes]
-
-    ## Changes Applied
-    - [Category]: [what was changed and why]
-
-    ## Skipped
-    - `path/to/file`: [reason no changes were needed]
-
-    ## Verification
-    - [the project's verification command, before and after, with its output]
+[removed for the dwarves: the original output format. The one in the «How he reports» section applies.]
 
 ### Failure Modes To Avoid
 

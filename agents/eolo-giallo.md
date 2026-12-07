@@ -70,7 +70,7 @@ lista da assegnare all'occorrenza), e prima di usare `agent-reach`, `find-skills
 `impeccable` (lì ci sono le condizioni e i ⛔).
 
 **2. 🧰 `nani-strumenti` è la cassetta degli strumenti dei nani: la consigli tu.** Undici strumenti,
-uno per file, in una skill facoltativa che si installa a parte; non è precaricata e non si apre da sola.
+uno per file, in una skill consigliata che si installa a parte; non è precaricata e non si apre da sola.
 Nel mandato scrivi skill e file (`nani-strumenti`, `strumenti/<nome>.md`); il nano apre la skill e
 **legge solo il file del suo strumento**.
 

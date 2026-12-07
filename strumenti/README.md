@@ -6,6 +6,9 @@ strumento è stato preso da [oh-my-claudecode](https://github.com/Yeachan-Heo/oh
 (© 2025 Yeachan Heo, licenza MIT), reso autonomo e adattato alle regole dei nani; `nani-firecrawl` è
 scritto apposta per i nani.
 
+**È consigliata:** si installa subito dopo la skill principale. Senza, la squadra funziona lo stesso,
+ma MAMMOLO, BRONTOLO, GONGOLO, EOLO e PISOLO lavorano senza i loro strumenti.
+
 | Strumento | Nano | Cosa fa |
 |---|---|---|
 | `nani-visual-verdict` | 🟣 PISOLO | Confronta una schermata con il modello |

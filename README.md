@@ -5,7 +5,7 @@
 🇮🇹 Italiano · 🇬🇧 [Read in English](README.en.md)
 
 [![Licenza](https://img.shields.io/badge/licenza-proprietaria-lightgrey.svg)](LICENSE)
-[![Versione](https://img.shields.io/badge/versione-1.17.0-blue.svg)](CHANGELOG.md)
+[![Versione](https://img.shields.io/badge/versione-1.18.0-blue.svg)](CHANGELOG.md)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#1-claude-code--come-plugin-consigliato)
 [![claude.ai](https://img.shields.io/badge/claude.ai-skill-purple.svg)](#2-claudeai--come-skill)
 [![Lingue](https://img.shields.io/badge/lingue-italiano%20%7C%20english-white.svg)](#quale-edizione)
@@ -33,7 +33,7 @@ C'è in **due edizioni, italiana e inglese**, con le stesse regole e la stessa v
 - **Onestà dichiarata.** Ogni affermazione importante porta un grado di certezza da A a E, ogni
   referto dice cosa non è stato verificato, e non si inventa nulla: ciò che non è verificato si
   scrive «non verificato» oppure si toglie.
-- **Strumenti in più, facoltativi.** La skill `nani-strumenti` aggiunge undici strumenti adattati ai
+- **Strumenti in più, consigliati.** La skill `nani-strumenti` aggiunge undici strumenti adattati ai
   nani: verifica delle prove, sicurezza in sola lettura, prove del codice, conflitti fra rami,
   lettura dei siti con Firecrawl. È
   scritta per aprirsi solo quando la chiede un nano.
@@ -211,7 +211,10 @@ Skill e sette agenti insieme, aggiornabili con un comando. In una sessione di Cl
 ```
 /plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani
 /plugin install biancaneve-e-i-sette-nani@biancaneve-e-i-sette-nani
+/plugin install nani-strumenti@biancaneve-e-i-sette-nani
 ```
+
+La seconda riga installa gli strumenti dei nani: è consigliata (punto 4).
 
 Gli agenti si chiamano `biancaneve-e-i-sette-nani:dotto-rosso`, `…:brontolo-verde` e così via.
 
@@ -221,6 +224,7 @@ Gli agenti si chiamano `biancaneve-e-i-sette-nani:dotto-rosso`, `…:brontolo-ve
    e non ricomprimerlo.
 2. In claude.ai apri **Customize → Skills** e carica lo zip.
 3. Accendi la skill.
+4. Consigliato: carica e accendi anche [`dist/nani-strumenti.zip`](dist/nani-strumenti.zip), gli strumenti dei nani (punto 4).
 
 In claude.ai non ci sono agenti in parallelo: i nani diventano passaggi in fila, e la skill dichiara
 che la regola delle due teste non è rispettata.
@@ -237,10 +241,17 @@ cp -r Biancaneve-e-i-sette-nani/skills/biancaneve-e-i-sette-nani .claude/skills/
 cp Biancaneve-e-i-sette-nani/agents/*.md .claude/agents/
 ```
 
-### 4. Gli strumenti in più: `nani-strumenti` (facoltativi)
+### 4. Gli strumenti in più: `nani-strumenti` (consigliati)
 
-Una skill sola con undici strumenti: dieci derivati da
-[oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (MIT) e adattati alle regole dei
+Una skill sola con undici strumenti. **È consigliata: installala subito dopo la skill principale.** Senza,
+la squadra funziona lo stesso, ma i nani perdono i loro attrezzi: MAMMOLO la verifica delle prove,
+BRONTOLO la sicurezza in sola lettura e il raggio di una modifica, GONGOLO le prove del codice, il codice
+minimo e i conflitti fra rami, EOLO la documentazione esterna, PISOLO la lettura dei siti con Firecrawl e
+il confronto delle schermate. Non è obbligatoria: chi non la usa ne fa a meno, e installata costa
+la sua descrizione in ogni conversazione e, su claude.ai, un posto fra le skill.
+
+Dieci strumenti derivano da
+[oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (MIT) e sono adattati alle regole dei
 nani: verifica delle prove, sicurezza in sola lettura, prove del codice, semplificazione, conflitti
 fra rami, documentazione esterna; uno, `nani-firecrawl`, scritto per i nani: EOLO collega Firecrawl e
 lo passa a PISOLO per leggere i siti. Non è precaricata: la consiglia EOLO, e il nano apre solo il file
@@ -309,7 +320,7 @@ en/                                 ← edizione inglese: skill, agenti e manife
                                        skill dei nani, memoria, altri usi (letti quando servono)
 agents/                             ← generati dalle schede: non toccarli a mano
 dist/biancaneve-e-i-sette-nani.zip  ← lo zip per claude.ai, generato
-strumenti/                          ← il secondo plugin, nani-strumenti (facoltativo)
+strumenti/                          ← il secondo plugin, nani-strumenti (consigliato)
 en/tools/                           ← nani-strumenti in inglese: dwarves-tools
 dist/nani-strumenti.zip             ← lo zip di nani-strumenti per claude.ai, generato
 .claude-plugin/                     ← manifest del plugin e del marketplace

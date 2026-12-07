@@ -5,7 +5,7 @@
 🇮🇹 [Leggi in italiano](README.md) · 🇬🇧 English
 
 [![License](https://img.shields.io/badge/license-proprietary-lightgrey.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.17.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.18.0-blue.svg)](CHANGELOG.md)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#1-claude-code--as-a-plugin-recommended)
 [![claude.ai](https://img.shields.io/badge/claude.ai-skill-purple.svg)](#2-claudeai--as-a-skill)
 [![Languages](https://img.shields.io/badge/languages-italiano%20%7C%20english-white.svg)](#which-edition)
@@ -36,7 +36,7 @@ PISOLO and CUCCIOLO (see «Which edition»).
 - **Honesty, stated up front.** Every important claim carries a certainty grade from A to E, every report
   says what was not verified, and nothing is made up: anything not verified is marked «not
   verified» or taken out.
-- **Optional extra tools.** The `dwarves-tools` skill adds eleven tools adapted to the dwarves:
+- **Recommended extra tools.** The `dwarves-tools` skill adds eleven tools adapted to the dwarves:
   checking evidence, read-only security checks, code tests, branch conflicts, reading websites
   with Firecrawl. It is written to load only when a dwarf asks for it.
 
@@ -226,7 +226,10 @@ Skill and seven agents together, updated with one command. In a Claude Code sess
 ```
 /plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani
 /plugin install snow-white-and-the-seven-dwarfs@biancaneve-e-i-sette-nani
+/plugin install dwarves-tools@biancaneve-e-i-sette-nani
 ```
+
+The second line installs the dwarves' tools: it is recommended (step 4).
 
 The agents are called `snow-white-and-the-seven-dwarfs:doc-red`, `…:grumpy-green` and so on.
 
@@ -236,6 +239,7 @@ The agents are called `snow-white-and-the-seven-dwarfs:doc-red`, `…:grumpy-gre
    Do not unzip it or re-zip it.
 2. In claude.ai open **Customize → Skills** and upload the zip.
 3. Turn the skill on.
+4. Recommended: also upload and turn on [`dist/dwarves-tools.zip`](dist/dwarves-tools.zip), the dwarves' tools (step 4).
 
 claude.ai cannot run agents in parallel: the dwarves become steps done one after another, and the
 skill states that the rule of two different heads is not met.
@@ -252,10 +256,17 @@ cp -r Biancaneve-e-i-sette-nani/en/skills/snow-white-and-the-seven-dwarfs .claud
 cp Biancaneve-e-i-sette-nani/en/agents/*.md .claude/agents/
 ```
 
-### 4. The extra tools: `dwarves-tools` (optional)
+### 4. The extra tools: `dwarves-tools` (recommended)
 
-One skill with eleven tools: ten derived from
-[oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (MIT) and adapted to the
+One skill with eleven tools. **It is recommended: install it right after the main skill.** Without it
+the team still works, but the dwarves lose their kit: BASHFUL loses evidence checking, GRUMPY read-only
+security checks and the blast radius of a change, HAPPY code tests, minimal code and branch conflicts,
+SNEEZY external documentation, SLEEPY reading websites with Firecrawl and comparing screenshots. It is
+not mandatory: if you do not use it you can do without it, and once installed it costs its description in
+every conversation and, on claude.ai, a skill slot.
+
+Ten tools derive from
+[oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (MIT) and are adapted to the
 dwarves' rules: checking evidence, read-only security checks, code tests, simplification, branch
 conflicts, external documentation; one, `dwarves-firecrawl`, written for the dwarves: SNEEZY
 connects Firecrawl and hands it to SLEEPY to read websites. It is not preloaded: SNEEZY recommends it,
@@ -326,7 +337,7 @@ en/skills/snow-white-and-the-seven-dwarfs/ ← English edition, the same rules
                                               dwarves' skills, memory, other uses (read when needed)
 agents/ · en/agents/                       ← generated from the cards: do not edit by hand
 dist/*.zip                                 ← the zips for claude.ai, generated
-en/tools/                                  ← the second plugin, dwarves-tools (optional)
+en/tools/                                  ← the second plugin, dwarves-tools (recommended)
 strumenti/                                 ← its Italian edition, nani-strumenti
 .claude-plugin/ · en/.claude-plugin/       ← plugin and marketplace manifests
 scripts/build.sh · scripts/check.py        ← generate and check

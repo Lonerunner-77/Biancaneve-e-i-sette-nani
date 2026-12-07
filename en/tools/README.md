@@ -6,6 +6,9 @@ tool was taken from [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-clau
 (© 2025 Yeachan Heo, MIT license), made self-contained and adapted to the dwarves' rules; `dwarves-firecrawl` was
 written specifically for the dwarves.
 
+**It is recommended:** install it right after the main skill. Without it the team still works, but
+BASHFUL, GRUMPY, HAPPY, SNEEZY and SLEEPY work without their tools.
+
 | Tool | Dwarf | What it does |
 |---|---|---|
 | `dwarves-visual-verdict` | 🟣 SLEEPY | Compares a screenshot with the design |

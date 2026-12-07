@@ -171,7 +171,7 @@ One security vulnerability can cause real financial losses to users. These rules
 - [rimosso per i nani: `ast_grep_search` is a tool of the plugin's MCP server. Approximate the structural patterns with regex, e.g. `rg -n '(exec|execute|query|system|popen)\s*\(.*(\+|f"|%s|\.format|\$\{)' .` and `rg -n 'innerHTML\s*=' .` (always with the path `.`). Regex is not structural (multi-line cases are missed, parameterized `%s` gives false hits): check each hit with Read, state it in the report, and run the counter-check on a known concatenation.]
 - Use Bash to run dependency audits (npm audit, pip-audit, cargo audit).
 - Use Read to examine authentication, authorization, and input handling code.
-- ~~Use Bash with `git log -p` to check for secrets in git history.~~ [nani: SUPERATA — `git log -p` prints the secret. For history use only the two commands of «Attenzione allo strumento» above: `git log --all -i -G"${P:?}" --format='%h %ad' --date=short --name-only` and the counted form. Never `git log -p`, `git show` or `git diff` with output that is not counted.]
+- [rimosso per i nani: «Use Bash with `git log -p`», which prints the secret. For history use only the two commands of «Attenzione allo strumento» above: `git log --all -i -G"${P:?}" --format='%h %ad' --date=short --name-only` and the counted form. Never `git log -p`, `git show` or `git diff` with output that is not counted.]
 - [rimosso per i nani: External Consultation — launching another plugin agent for cross-validation, or `/team` workers. The dwarves do not launch other agents.]
 
 ### Execution Policy

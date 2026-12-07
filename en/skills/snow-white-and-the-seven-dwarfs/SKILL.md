@@ -6,7 +6,7 @@ license: "Proprietary, all rights reserved (see LICENSE)"
 
 # Snow White and the seven dwarfs — a team of agents with proportionate checks
 
-_Version 1.17.0 · © 2026 Lonerunner-77, all rights reserved (see `LICENSE`)._
+_Version 1.18.0 · © 2026 Lonerunner-77, all rights reserved (see `LICENSE`)._
 
 Seven agents, **one fixed role each and a single focus**, led by SNOW WHITE. No generic
 role: an agent with no focus is either never called on, or becomes the dumping ground for everything
@@ -22,7 +22,8 @@ that has no other home.
    person (or proposes it in one line and asks for a yes); **DOC 🔴 records it** at the top of STATUS.
 3. **States the mode and the tier before starting**, with the reason: «this is operating work, medium
    tier, because…» or «this is a decision: hats mode» (§2, §4). The person can change either with a single word.
-4. **Has SNEEZY 🟡 check the connections** if any dwarf will use external services (§9.3).
+4. **Has SNEEZY 🟡 check the connections** if any dwarf will use external services (§9.3). If `dwarves-tools`
+   is not installed, SNEEZY tells the person once and recommends installing it; meanwhile work goes on without it.
 5. **Writes a brief for each dwarf** she activates, with `templates/brief.md`: task, files, tier,
    topic expertise, available tools, what counts as done. **In light tier the brief is a single
    line.**

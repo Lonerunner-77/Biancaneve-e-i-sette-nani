@@ -1,5 +1,18 @@
 # Cronologia
 
+## 1.18.0 — 7 dicembre 2026 (con `nani-strumenti` e `dwarves-tools` 1.2.0)
+
+- **Niente dati superati nella skill.** Tolte le parti marcate SUPERATA, che venivano lette e
+  consumavano token: la tabella in archivio in fondo a `regole/skill-eolo.md` (in inglese
+  `rules/sneezy-skills.md`); negli strumenti `nani-…` / `dwarves-…`, le righe d'origine barrate
+  (`git log -p`, le impostazioni di sforzo del plugin, il formato di uscita in inglese di
+  `nani-code-simplifier`), sostituite da una riga «[rimosso per i nani: …]». Restano le regole che
+  dicono di marcare SUPERATO nei registri del progetto: sono regole, non dati superati.
+- **`nani-strumenti` consigliata, non più facoltativa.** Nel README si installa subito dopo la skill
+  principale (comando in più per Claude Code, zip in più per claude.ai) e si dice cosa perde ogni nano
+  senza. All'avvio, se manca, EOLO lo dice alla persona una volta. Non è obbligatoria: la squadra
+  funziona anche senza. L'indice della skill dice a cosa serve e quanto costa in token.
+
 ## 1.17.0 — 7 dicembre 2026
 
 - **EOLO più leggero e più chiaro.** La scheda di EOLO (in inglese SNEEZY) passa da 15.856 a 11.408

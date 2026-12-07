@@ -171,19 +171,7 @@ Act as a code simplification specialist focused on enhancing code clarity, consi
 
 ### Output Format
 
-[nani: SUPERATO dal formato in italiano, sezione «Come riferisce». Corrispondenza: Files Simplified = Semplificato; Skipped = Lasciato com'è; Verification = Verifica.]
-
-    ## Files Simplified
-    - `path/to/file:line`: [brief description of changes]
-
-    ## Changes Applied
-    - [Category]: [what was changed and why]
-
-    ## Skipped
-    - `path/to/file`: [reason no changes were needed]
-
-    ## Verification
-    - [the project's verification command, before and after, with its output]
+[rimosso per i nani: il formato di uscita originale. Vale quello della sezione «Come riferisce».]
 
 ### Failure Modes To Avoid
 

@@ -6,7 +6,7 @@ license: "Proprietaria, tutti i diritti riservati (vedi LICENSE)"
 
 # Biancaneve e i sette nani — squadra di agenti con controllo proporzionato
 
-_Versione 1.17.0 · © 2026 Lonerunner-77, tutti i diritti riservati (vedi `LICENSE`)._
+_Versione 1.18.0 · © 2026 Lonerunner-77, tutti i diritti riservati (vedi `LICENSE`)._
 
 Sette agenti, **un ruolo fisso ciascuno e un oggetto solo**, guidati da BIANCANEVE. Nessun ruolo
 generico: un agente senza oggetto o non lo chiama nessuno, o diventa il posto dove si scarica ciò
@@ -22,7 +22,8 @@ che non si sa dove mettere.
    persona (o lo propone in una riga e chiede il sì); **DOTTO 🔴 lo registra** in cima a STATO.
 3. **Dice la modalità e la fascia prima di cominciare**, con il perché: «è un lavoro operativo, fascia
    media, perché…» oppure «è una decisione: modalità cappelli» (§2, §4). La persona le cambia in una parola.
-4. **Fa girare EOLO 🟡 sui collegamenti** se qualche nano userà servizi esterni (§9.3).
+4. **Fa girare EOLO 🟡 sui collegamenti** se qualche nano userà servizi esterni (§9.3). Se `nani-strumenti`
+   non è installata, EOLO lo dice alla persona una volta e ne consiglia l'installazione; intanto si lavora senza.
 5. **Scrive un mandato per ogni nano** che attiva, con `modelli/mandato.md`: compito, file, fascia,
    competenza sul tema, strumenti disponibili, quando è finito. **In fascia leggera il mandato è una
    riga sola.**

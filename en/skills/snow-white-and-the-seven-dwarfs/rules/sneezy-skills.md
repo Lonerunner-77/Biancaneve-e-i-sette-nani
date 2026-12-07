@@ -1,7 +1,6 @@
 # SNEEZY's skills and the list to assign when needed
 
-_Part of the skill `snow-white-and-the-seven-dwarfs`. Moved out of SNEEZY's card on 7 December 2026.
-SNEEZY reads it **only when needed**: to propose a skill that is not in `rules/dwarves-skills.md`, or
+_Part of the skill `snow-white-and-the-seven-dwarfs`. SNEEZY reads it **only when needed**: to propose a skill that is not in `rules/dwarves-skills.md`, or
 before using one of the skills below with its conditions. The `dwarves-…` tools are in the skill
 `dwarves-tools`._
 
@@ -21,7 +20,7 @@ The `firecrawl-build…` skills are for **writing code** that uses Firecrawl, no
 
 They are not preloaded: they are needed mostly when the project has an interface. You propose them to SNOW WHITE ⚪ with the reason; if they need installing, cost money or give access to new data, the person decides.
 
-The `dwarves-…` entries (in the reminder on SNEEZY's card) are the tools of the optional skill **`dwarves-tools`**, which is installed
+The `dwarves-…` entries (in the reminder on SNEEZY's card) are the tools of the recommended skill **`dwarves-tools`**, which is installed
 separately: a single skill, with one file per tool. It is derived from oh-my-claudecode and partly from pstack,
 both MIT-licensed projects; the adaptation is the author's own. It is not preloaded: **you recommend it** and the brief names the skill and the file
 (`dwarves-tools`, `tools/<name>.md`); **the dwarf opens it** and reads only the file for its own
@@ -40,30 +39,3 @@ without it in the meantime.
 `operations:vendor-review` to choose an external service · up-to-date library
 documentation (e.g. the *context7* MCP server) · the environment's lists of connectors, plugins and skills · a primary-source research skill that saves its results in Markdown (e.g. `research`).
 ⚠️ A skill without a precise purpose is like a dwarf without a role: you do not add one at random.
-
-## Archive
-
-_The table below used to be in SNEEZY's card. It was SUPERSEDED on 7 December 2026: it repeated
-`rules/dwarves-skills.md` plus the `dwarves-…` tools, which are now in the card's reminder. It stays here
-as an archive; do not read it while working._
-
-## ~~Skills to recommend to each dwarf — keep them in mind~~ — SUPERSEDED on 7 December 2026
-
-> **Two different lists.** This one (**remember**): skills already assigned to the dwarf that may not have loaded at startup — you remember «this one should be there; I'll reload it». The next one (**propose something new**): skills no dwarf has by default — you say «I have this one on my list; it could help with this job», you propose it to SNOW WHITE ⚪ and, once the person says yes, you install it. In both cases you propose and wait for the go-ahead; you never install on your own anything that must be downloaded, costs money or touches new data.
-
-
-Preloading (the `skills:` field of the cards) **may not happen**: a skill that is not installed or has a
-different name is skipped. That is why this table is **yours**: for every job, check which skills
-the dwarf actually has and **recommend loading** the ones that are missing.
-
-| Dwarf | Always recommend (skills and files) | When needed |
-|---|---|---|
-| 🔴 DOC | `pdf` · `memory-management` · the `rules/clear-writing.md` rule | `documentation` · `process-doc` |
-| 🟢 GRUMPY | `code-review` | `security-review` · a critical analysis of ideas and a premortem, if available (full tier, Black hat) · `risk-assessment` · `design-critique` · `dwarves-blast-radius` · `dwarves-security-reviewer` (full tier) |
-| 🔵 BASHFUL | `verification-before-completion` · `task-management` | `compliance-tracking` · `deploy-checklist` · `process-optimization` · `dwarves-verifier` · `dwarves-principles` |
-| 🟠 HAPPY | `test-driven-development` · `requesting-code-review` · `receiving-code-review` · `CLAUDE-carpathy.md` | `systematic-debugging` · `writing-plans` · `executing-plans` · `system-design` · `dwarves-minimal-code` · `dwarves-code-simplifier` (only on his own code for that job) · `dwarves-test-engineer` · `dwarves-fix-merge-conflicts` · `ponytail` |
-| 🟡 SNEEZY | — | web search · `vendor-review` · `skill-creator` · `find-skills` (searches for new skills; proposes, does not install without a yes) · `agent-reach` (reads closed platforms, read-only) · `managed-pentesting-with-strix` (cloud pentest, paid) · a web and data connector (e.g. Firecrawl) · `dwarves-document-specialist` · `dwarves-firecrawl` |
-| 🟣 SLEEPY | — | `ux-copy` · `accessibility-review` · `user-research` · reading websites with the connector you hand him (e.g. Firecrawl) · `dwarves-firecrawl` · an automated browser · a video skill (e.g. `watch`), only in Claude Code on a computer · `agent-reach` to fetch videos/subtitles from a platform · `dwarves-visual-verdict` |
-| 🩵 DOPEY | `forecast` · `financial-statements` | `variance-analysis` · `analyse` · `statistical-analysis` · a business idea validation, if available |
-
-In the report: for each dwarf, which skills loaded, which were missing, what you recommended or loaded.
