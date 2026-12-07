@@ -36,9 +36,9 @@ PISOLO and CUCCIOLO (see «Which edition»).
 - **Honesty, stated up front.** Every important claim carries a certainty grade from A to E, every report
   says what was not verified, and nothing is made up: anything not verified is marked «not
   verified» or taken out.
-- **Optional extra tools.** The `nani-strumenti` skill adds eleven tools adapted to the dwarves:
+- **Optional extra tools.** The `dwarves-tools` skill adds eleven tools adapted to the dwarves:
   checking evidence, read-only security checks, code tests, branch conflicts, reading websites
-  with Firecrawl. It is written to load only when a dwarf asks for it. *It exists in Italian only.*
+  with Firecrawl. It is written to load only when a dwarf asks for it.
 
 ---
 
@@ -251,22 +251,22 @@ cp -r Biancaneve-e-i-sette-nani/en/skills/snow-white-and-the-seven-dwarfs .claud
 cp Biancaneve-e-i-sette-nani/en/agents/*.md .claude/agents/
 ```
 
-### 4. The extra tools: `nani-strumenti` (optional, Italian only)
+### 4. The extra tools: `dwarves-tools` (optional)
 
 One skill with eleven tools: ten derived from
 [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (MIT) and adapted to the
 dwarves' rules: checking evidence, read-only security checks, code tests, simplification, branch
-conflicts, external documentation; one, `nani-firecrawl`, written for the dwarves: SNEEZY
+conflicts, external documentation; one, `dwarves-firecrawl`, written for the dwarves: SNEEZY
 connects Firecrawl and hands it to SLEEPY to read websites. It is not preloaded: SNEEZY recommends it,
 and the dwarf opens only the file for the tool it needs. Once installed, Claude sees it in every
 session: its description says it is used only with the dwarves. List and details in
-[`strumenti/README.md`](strumenti/README.md) (in Italian).
+[`en/tools/README.md`](en/tools/README.md). The Italian edition is `nani-strumenti`.
 
 ```
-/plugin install nani-strumenti@biancaneve-e-i-sette-nani
+/plugin install dwarves-tools@biancaneve-e-i-sette-nani
 ```
 
-On claude.ai: one zip, [`dist/nani-strumenti.zip`](dist/nani-strumenti.zip), uploaded like the
+On claude.ai: one zip, [`dist/dwarves-tools.zip`](dist/dwarves-tools.zip), uploaded like the
 main skill.
 
 ---
@@ -303,7 +303,7 @@ break-even.
 **Do I have to install the skills the dwarves use?**
 They are recommended, not required. A missing skill does not stop the dwarf: it carries on without it
 and says so in the report. SNEEZY knows which ones to recommend to each dwarf. The eleven tools in
-`nani-strumenti` are made for the dwarves: they are installed separately, in one step (see
+`dwarves-tools` are made for the dwarves: they are installed separately, in one step (see
 «Installation», step 4).
 
 **Which language does it answer in?**
@@ -323,7 +323,8 @@ en/skills/snow-white-and-the-seven-dwarfs/ ← English edition, the same rules
   rules/                                   ← clear writing, Karpathy's principles, certainty, on watch
 agents/ · en/agents/                       ← generated from the cards: do not edit by hand
 dist/*.zip                                 ← the zips for claude.ai, generated
-strumenti/                                 ← the second plugin, nani-strumenti (optional, Italian)
+en/tools/                                  ← the second plugin, dwarves-tools (optional)
+strumenti/                                 ← its Italian edition, nani-strumenti
 .claude-plugin/ · en/.claude-plugin/       ← plugin and marketplace manifests
 scripts/build.sh · scripts/check.py        ← generate and check
 ```
@@ -333,7 +334,8 @@ scripts/build.sh · scripts/check.py        ← generate and check
 For a change:
 
 1. Change the files in `skills/biancaneve-e-i-sette-nani/` **and** the same files in
-   `en/skills/snow-white-and-the-seven-dwarfs/`, or in `strumenti/skills/nani-strumenti/`.
+   `en/skills/snow-white-and-the-seven-dwarfs/`, or in `strumenti/skills/nani-strumenti/` **and**
+   `en/tools/skills/dwarves-tools/`.
 2. Run `./scripts/build.sh`: it regenerates the agents and the zips.
 3. Run `python3 scripts/check.py`: it checks name and description for claude.ai, that the agents
    are the same as the cards, that no dwarf can launch other agents, that the two editions have the
@@ -354,11 +356,10 @@ license terms.
 ## License
 
 Proprietary license, all rights reserved: see [`LICENSE`](LICENSE) (in Italian). Personal use is
-free. Without the
-author's written permission the skill cannot be copied, modified, distributed or sold. People who
+free. Without the author's written permission the skill cannot be copied, modified, distributed or sold. People who
 receive it from the author use it on the agreed terms.
 
-The tools in `nani-strumenti` derive from projects under the MIT license (oh-my-claudecode,
+The tools in `dwarves-tools` (and `nani-strumenti`) derive from projects under the MIT license (oh-my-claudecode,
 pstack): their copyright notices and license texts stay in the package.
 
 Versions up to 1.4.1 came with the MIT license.

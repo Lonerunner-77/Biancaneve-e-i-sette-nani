@@ -6,6 +6,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SKILL = ROOT / "skills" / "biancaneve-e-i-sette-nani"
 EN = ROOT / "en" / "skills" / "snow-white-and-the-seven-dwarfs"
 NS = ROOT / "strumenti" / "skills" / "nani-strumenti"
+NSE = ROOT / "en" / "tools" / "skills" / "dwarves-tools"
 AMMESSI = {"name", "description", "license", "metadata", "compatibility", "allowed-tools"}
 errors = []
 
@@ -135,43 +136,49 @@ for p in sorted(ROOT.rglob("*")):
 controlla_zip(ROOT / "dist" / "biancaneve-e-i-sette-nani.zip", SKILL)
 controlla_zip(ROOT / "dist" / "snow-white-and-the-seven-dwarfs.zip", EN)
 
-# 5. nani-strumenti: una skill sola, con un file per strumento
-controlla_skill(NS, "nani-strumenti")
-altre = sorted(p.name for p in NS.parent.iterdir() if p.name != "nani-strumenti")
-if altre:
-    errors.append(f"strumenti/skills: deve contenere solo nani-strumenti, trovate anche {altre}")
-for lic in ("LICENSE", "LICENSE-OMC.txt", "LICENSE-PSTACK.txt"):
-    for dove in (NS, ROOT / "strumenti"):
-        if not (dove / lic).exists():
-            errors.append(f"{dove.relative_to(ROOT)}: manca {lic}")
-indice = (NS / "SKILL.md").read_text(encoding="utf-8")
-file_strumenti = {p.name for p in (NS / "strumenti").glob("*.md")}
-citati = set(re.findall(r"`strumenti/([a-z0-9-]+\.md)`", indice))
-if file_strumenti != citati:
-    errors.append(f"nani-strumenti: indice e file diversi: senza file {sorted(citati - file_strumenti)}, fuori dall'indice {sorted(file_strumenti - citati)}")
-LANCIA = r"subagent_type|\bTask\(|\bAgent\(|strumento Agent|Agent tool|\bspawn (a|an|the) |/team\b"
-for p in sorted((NS / "strumenti").glob("*.md")):
-    c = p.read_text(encoding="utf-8")
-    if c.startswith("---"):
-        errors.append(f"nani-strumenti/{p.name}: non deve avere frontmatter (non è una skill a sé)")
-    if "## Come la usa" not in c or "LICENSE-OMC.txt" not in c:
-        errors.append(f"nani-strumenti/{p.name}: manca la sezione «Come la usa» o la riga della licenza")
-    if "§" in re.sub(r"Karpathy §\d", "", c):
-        errors.append(f"nani-strumenti/{p.name}: cita un paragrafo per numero (§): i numeri cambiano fra le versioni, usa il titolo")
-    m = re.search(r"regol[ae] (di onestà )?\d|\brules? \d|compito \d", c)
-    if m:
-        errors.append(f"nani-strumenti/{p.name}: cita una regola per numero («{m.group(0)}»): usa il titolo")
-    m = re.search(r"\b(engineering|superpowers|operations|productivity|design|finance|sales|data|marketing-skills|context-engineering|legal):[a-z]", c)
-    if m:
-        errors.append(f"nani-strumenti/{p.name}: nomina una skill con il prefisso di un plugin («{m.group(0)}»): non tutti lo hanno")
-    for riga in c.splitlines():
-        # Le righe che dicono cosa è stato tolto o vietato possono nominare gli agenti.
-        if re.search(LANCIA, riga) and not re.search(r"rimosso per i nani|\[nani:|Non lancia|non lancia|Modifiche:", riga):
-            errors.append(f"nani-strumenti/{p.name}: sembra lanciare agenti: «{riga.strip()[:60]}…»")
+# 5. nani-strumenti (e dwarves-tools): una skill sola, con un file per strumento
+def controlla_strumenti(NS, cartella_strumenti, etichetta, intestazione, prefisso):
+    controlla_skill(NS, etichetta)
+    altre = sorted(p.name for p in NS.parent.iterdir() if p.name != NS.name)
+    if altre:
+        errors.append(f"{NS.parent.relative_to(ROOT)}: deve contenere solo {NS.name}, trovate anche {altre}")
+    for lic in ("LICENSE", "LICENSE-OMC.txt", "LICENSE-PSTACK.txt"):
+        for dove in (NS, NS.parent.parent):
+            if not (dove / lic).exists():
+                errors.append(f"{dove.relative_to(ROOT)}: manca {lic}")
+    indice = (NS / "SKILL.md").read_text(encoding="utf-8")
+    file_strumenti = {p.name for p in (NS / cartella_strumenti).glob("*.md")}
+    citati = set(re.findall(r"`" + cartella_strumenti + r"/([a-z0-9-]+\.md)`", indice))
+    if file_strumenti != citati:
+        errors.append(f"{etichetta}: indice e file diversi: senza file {sorted(citati - file_strumenti)}, fuori dall'indice {sorted(file_strumenti - citati)}")
+    LANCIA = r"subagent_type|\bTask\(|\bAgent\(|strumento Agent|Agent tool|\bspawn (a|an|the) |/team\b"
+    for p in sorted((NS / cartella_strumenti).glob("*.md")):
+        c = p.read_text(encoding="utf-8")
+        if c.startswith("---"):
+            errors.append(f"{etichetta}/{p.name}: non deve avere frontmatter (non è una skill a sé)")
+        if intestazione not in c or "LICENSE-OMC.txt" not in c:
+            errors.append(f"{etichetta}/{p.name}: manca la sezione «Come la usa» o la riga della licenza")
+        if "§" in re.sub(r"Karpathy §\d", "", c):
+            errors.append(f"{etichetta}/{p.name}: cita un paragrafo per numero (§): i numeri cambiano fra le versioni, usa il titolo")
+        m = re.search(r"regol[ae] (di onestà )?\d|\brules? \d|compito \d", c)
+        if m:
+            errors.append(f"{etichetta}/{p.name}: cita una regola per numero («{m.group(0)}»): usa il titolo")
+        m = re.search(r"\b(engineering|superpowers|operations|productivity|design|finance|sales|data|marketing-skills|context-engineering|legal):[a-z]", c)
+        if m:
+            errors.append(f"{etichetta}/{p.name}: nomina una skill con il prefisso di un plugin («{m.group(0)}»): non tutti lo hanno")
+        for riga in c.splitlines():
+            # Le righe che dicono cosa è stato tolto o vietato possono nominare gli agenti.
+            if re.search(LANCIA, riga) and not re.search(r"rimosso per i nani|\[nani:|Non lancia|non lancia|Modifiche:|removed for the dwarves|\[dwarves:|Does not launch|does not launch|Changes:", riga):
+                errors.append(f"{etichetta}/{p.name}: sembra lanciare agenti: «{riga.strip()[:60]}…»")
+
+
+controlla_strumenti(NS, "strumenti", "nani-strumenti", "## Come la usa", "nani-")
+controlla_strumenti(NSE, "tools", "dwarves-tools", "## How ", "dwarves-")
 controlla_zip(ROOT / "dist" / "nani-strumenti.zip", NS)
+controlla_zip(ROOT / "dist" / "dwarves-tools.zip", NSE)
 
 # 5b. Nessun file nascosto dentro le skill (un .env o una bozza finirebbero nel repository)
-for cartella in (SKILL, EN, NS):
+for cartella in (SKILL, EN, NS, NSE):
     nascosti = sorted(str(p.relative_to(ROOT)) for p in cartella.rglob("*")
                       if any(x.startswith(".") for x in p.relative_to(cartella).parts) and p.name != ".DS_Store")
     if nascosti:
@@ -188,6 +195,7 @@ for cartella, richiesti, manifest in (
     (SKILL, ("LICENSE", "LEGGIMI.md", "LICENSE-KARPATHY-SKILLS.txt"), ".claude-plugin/plugin.json"),
     (EN, ("LICENSE", "README.md", "LICENSE-KARPATHY-SKILLS.txt"), "en/.claude-plugin/plugin.json"),
     (NS, ("LICENSE", "LEGGIMI.md"), "strumenti/.claude-plugin/plugin.json"),
+    (NSE, ("LICENSE", "README.md"), "en/tools/.claude-plugin/plugin.json"),
 ):
     for nome in richiesti:
         if not (cartella / nome).exists():
@@ -200,11 +208,11 @@ for cartella, richiesti, manifest in (
         errors.append(f"{cartella.relative_to(ROOT)}/SKILL.md: non dichiara la versione {v} di {manifest}")
 
 # 6. Manifest, catalogo e versioni
-orfani = sorted(p.name for p in (ROOT / "dist").iterdir() if p.name not in {"biancaneve-e-i-sette-nani.zip", "snow-white-and-the-seven-dwarfs.zip", "nani-strumenti.zip"})
+orfani = sorted(p.name for p in (ROOT / "dist").iterdir() if p.name not in {"biancaneve-e-i-sette-nani.zip", "snow-white-and-the-seven-dwarfs.zip", "nani-strumenti.zip", "dwarves-tools.zip"})
 if orfani:
     errors.append(f"dist/: file non previsti: {orfani}")
 manifest = {}
-for rel in (".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "en/.claude-plugin/plugin.json", "strumenti/.claude-plugin/plugin.json"):
+for rel in (".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", "en/.claude-plugin/plugin.json", "strumenti/.claude-plugin/plugin.json", "en/tools/.claude-plugin/plugin.json"):
     try:
         manifest[rel] = json.loads((ROOT / rel).read_text(encoding="utf-8"))
     except (OSError, ValueError) as e:

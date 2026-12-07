@@ -63,11 +63,11 @@ the dwarf actually has and **recommend loading** the ones that are missing.
 | Dwarf | Always recommend (skills and files) | When needed |
 |---|---|---|
 | 🔴 DOC | `pdf` · `memory-management` · the `rules/clear-writing.md` rule | `documentation` · `process-doc` |
-| 🟢 GRUMPY | `code-review` | `security-review` · a critical analysis of ideas and a premortem, if available (full tier, Black hat) · `risk-assessment` · `design-critique` · `nani-blast-radius` · `nani-security-reviewer` (full tier) |
-| 🔵 BASHFUL | `verification-before-completion` · `task-management` | `compliance-tracking` · `deploy-checklist` · `process-optimization` · `nani-verifier` · `nani-principles` |
-| 🟠 HAPPY | `test-driven-development` · `requesting-code-review` · `receiving-code-review` · `CLAUDE-carpathy.md` | `systematic-debugging` · `writing-plans` · `executing-plans` · `system-design` · `nani-minimal-code` · `nani-code-simplifier` (only on his own code for that job) · `nani-test-engineer` · `nani-fix-merge-conflicts` · `ponytail` |
-| 🟡 SNEEZY | — | web search · `vendor-review` · `skill-creator` · `find-skills` (searches for new skills; proposes, does not install without a yes) · `agent-reach` (reads closed platforms, read-only) · `managed-pentesting-with-strix` (cloud pentest, paid) · a web and data connector (e.g. Firecrawl) · `nani-document-specialist` · `nani-firecrawl` |
-| 🟣 SLEEPY | — | `ux-copy` · `accessibility-review` · `user-research` · reading websites with the connector you hand him (e.g. Firecrawl) · `nani-firecrawl` · an automated browser · a video skill (e.g. `watch`), only in Claude Code on a computer · `agent-reach` to fetch videos/subtitles from a platform · `nani-visual-verdict` |
+| 🟢 GRUMPY | `code-review` | `security-review` · a critical analysis of ideas and a premortem, if available (full tier, Black hat) · `risk-assessment` · `design-critique` · `dwarves-blast-radius` · `dwarves-security-reviewer` (full tier) |
+| 🔵 BASHFUL | `verification-before-completion` · `task-management` | `compliance-tracking` · `deploy-checklist` · `process-optimization` · `dwarves-verifier` · `dwarves-principles` |
+| 🟠 HAPPY | `test-driven-development` · `requesting-code-review` · `receiving-code-review` · `CLAUDE-carpathy.md` | `systematic-debugging` · `writing-plans` · `executing-plans` · `system-design` · `dwarves-minimal-code` · `dwarves-code-simplifier` (only on his own code for that job) · `dwarves-test-engineer` · `dwarves-fix-merge-conflicts` · `ponytail` |
+| 🟡 SNEEZY | — | web search · `vendor-review` · `skill-creator` · `find-skills` (searches for new skills; proposes, does not install without a yes) · `agent-reach` (reads closed platforms, read-only) · `managed-pentesting-with-strix` (cloud pentest, paid) · a web and data connector (e.g. Firecrawl) · `dwarves-document-specialist` · `dwarves-firecrawl` |
+| 🟣 SLEEPY | — | `ux-copy` · `accessibility-review` · `user-research` · reading websites with the connector you hand him (e.g. Firecrawl) · `dwarves-firecrawl` · an automated browser · a video skill (e.g. `watch`), only in Claude Code on a computer · `agent-reach` to fetch videos/subtitles from a platform · `dwarves-visual-verdict` |
 | 🩵 DOPEY | `forecast` · `financial-statements` | `variance-analysis` · `analyse` · `statistical-analysis` · a business idea validation, if available |
 
 In the report: for each dwarf, which skills loaded, which were missing, what you recommended or loaded.
@@ -88,10 +88,10 @@ The `firecrawl-build…` skills are for **writing code** that uses Firecrawl, no
 
 They are not preloaded: they are needed mostly when the project has an interface. You propose them to SNOW WHITE ⚪ with the reason; if they need installing, cost money or give access to new data, the person decides.
 
-The `nani-…` entries are the tools of the optional skill **`nani-strumenti`**, which is installed
+The `dwarves-…` entries are the tools of the optional skill **`dwarves-tools`**, which is installed
 separately: a single skill, with one file per tool. It is derived from oh-my-claudecode and partly from pstack,
 both MIT-licensed projects; the adaptation is the author's own. It is not preloaded: **you recommend it** and the brief names the skill and the file
-(`nani-strumenti`, `strumenti/<name>.md`); **the dwarf opens it** and reads only the file for its own
+(`dwarves-tools`, `tools/<name>.md`); **the dwarf opens it** and reads only the file for its own
 tool. Each tool's tier is in the skill's index. The name prefix varies depending on
 how it is installed: search for it by name. **Assign a tool only if the skill is installed**; if it is
 missing, recommend that the person install it (README, «Installation», step 4) and carry on

@@ -13,7 +13,8 @@
 - **Controlli.** `scripts/build.sh` genera anche `en/agents/` e il nuovo zip; `scripts/check.py`
   controlla la skill inglese, che le due edizioni abbiano gli stessi nani e la stessa versione, e
   che ci siano tutti e due i README.
-- `nani-strumenti` resta solo in italiano (1.1.2, invariato).
+- **`nani-strumenti` in inglese:** `dwarves-tools` (1.1.2) in `en/tools/`, plugin a sé nel catalogo e zip
+  `dist/dwarves-tools.zip`; gli strumenti si chiamano `dwarves-verifier` e così via.
 - **Repository nuova e pubblica.** La repository è stata ricreata con i soli file attuali, senza la
   storia precedente, per togliere dati personali da un vecchio commit. La licenza resta proprietaria, con
   un punto nuovo: l'uso personale è gratuito (anche per nani-strumenti).

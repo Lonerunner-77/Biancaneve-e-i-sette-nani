@@ -71,8 +71,8 @@ fixes properly. **On request:** `systematic-debugging`
 only on confirmed defects · `writing-plans` + `executing-plans` for long jobs ·
 `engineering:system-design` for a new system · a skill for throwaway prototypes to explore a design question (e.g. `prototype`); SLEEPY 🟣 tests it.
 
-**`nani-…` tools.** If the brief names one, open the `nani-strumenti` skill and read only the
-file `strumenti/<name>.md`. If the skill is missing, say so at the top of the report and carry on without it.
+**`dwarves-…` tools.** If the brief names one, open the `dwarves-tools` skill and read only the
+file `tools/<name>.md`. If the skill is missing, say so at the top of the report and carry on without it.
 
 ## In decision mode
 

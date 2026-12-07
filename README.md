@@ -50,7 +50,7 @@ C'è in **due edizioni, italiana e inglese**, con le stesse regole e la stessa v
 Nell'edizione inglese i nani hanno i nomi inglesi: DOC (DOTTO), GRUMPY (BRONTOLO), BASHFUL
 (MAMMOLO), HAPPY (GONGOLO), SNEEZY (EOLO), SLEEPY (PISOLO), DOPEY (CUCCIOLO); BIANCANEVE è SNOW WHITE. **Installane una sola:** con tutte e due
 Claude vede ogni nano due volte. L'edizione inglese si installa come spiegato in
-[README.en.md](README.en.md#installation). `nani-strumenti` esiste solo in italiano.
+[README.en.md](README.en.md#installation). `nani-strumenti` in inglese si chiama `dwarves-tools` (cartella `en/tools/`).
 
 ---
 
@@ -308,6 +308,7 @@ en/                                 ← edizione inglese: skill, agenti e manife
 agents/                             ← generati dalle schede: non toccarli a mano
 dist/biancaneve-e-i-sette-nani.zip  ← lo zip per claude.ai, generato
 strumenti/                          ← il secondo plugin, nani-strumenti (facoltativo)
+en/tools/                           ← nani-strumenti in inglese: dwarves-tools
 dist/nani-strumenti.zip             ← lo zip di nani-strumenti per claude.ai, generato
 .claude-plugin/                     ← manifest del plugin e del marketplace
 scripts/build.sh · scripts/check.py ← generano e controllano

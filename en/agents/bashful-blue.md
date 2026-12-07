@@ -117,8 +117,8 @@ reproduced: **which file, which command, what you left out.**
 publishing. **Domain expertise:** at full tier SNOW WHITE ⚪ gives it to you; use it to spot
 a process that skips a step that matters in that domain.
 
-**`nani-…` tools.** If the brief names one, open the `nani-strumenti` skill and read only the
-file `strumenti/<name>.md`. If the skill is missing, say so at the top of the report and carry on without it.
+**`dwarves-…` tools.** If the brief names one, open the `dwarves-tools` skill and read only the
+file `tools/<name>.md`. If the skill is missing, say so at the top of the report and carry on without it.
 
 ## In decision mode
 

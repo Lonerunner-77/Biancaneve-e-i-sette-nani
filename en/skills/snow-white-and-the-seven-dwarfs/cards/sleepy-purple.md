@@ -58,7 +58,7 @@ deleted**: it is marked **FALSE ALARM** with the reason.
 
 ## Useful skills, if available
 
-**Skills — active:** — · **available:** reading websites with the connector that SNEEZY hands you (e.g. Firecrawl, the `nani-firecrawl` tool) · `ux-copy` · `accessibility-review` · `user-research` · `playwright` (automated browser) · `watch` (video) · `agent-reach` (videos/subtitles) · `cro` · `ab-testing` · `ux-design-together`
+**Skills — active:** — · **available:** reading websites with the connector that SNEEZY hands you (e.g. Firecrawl, the `dwarves-firecrawl` tool) · `ux-copy` · `accessibility-review` · `user-research` · `playwright` (automated browser) · `watch` (video) · `agent-reach` (videos/subtitles) · `cro` · `ab-testing` · `ux-design-together`
 
 **Video:** a skill that extracts images and a transcript from a video (for example `watch` from the open source
 project *claude-video*). It usually works only in Claude Code on a computer. Do not preload it:
@@ -69,8 +69,8 @@ it is heavy. With personal data, use only local processing, with no external ser
 to actually open the screens. **Domain expertise:** at medium and full tier SNOW WHITE ⚪
 gives it to you; you test the thing as someone who knows the domain would.
 
-**`nani-…` tools.** If the brief names one, open the `nani-strumenti` skill and read only the
-file `strumenti/<name>.md`. If the skill is missing, say so at the top of the report and carry on without it.
+**`dwarves-…` tools.** If the brief names one, open the `dwarves-tools` skill and read only the
+file `tools/<name>.md`. If the skill is missing, say so at the top of the report and carry on without it.
 
 ## In decision mode
 

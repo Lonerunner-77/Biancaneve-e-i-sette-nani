@@ -37,5 +37,6 @@ zip_skill() {
 mkdir -p dist
 zip_skill skills biancaneve-e-i-sette-nani
 zip_skill en/skills snow-white-and-the-seven-dwarfs
-zip_skill strumenti/skills nani-strumenti   # il secondo plugin: una skill sola, un file per strumento
+zip_skill strumenti/skills nani-strumenti
+zip_skill en/tools/skills dwarves-tools          # nani-strumenti in inglese   # il secondo plugin: una skill sola, un file per strumento
 echo "agents/: $(ls agents | wc -l) file · en/agents/: $(ls en/agents | wc -l) file · zip: $(ls dist/*.zip | xargs -n1 basename | tr '\n' ' ')"

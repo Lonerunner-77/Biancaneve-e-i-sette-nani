@@ -66,8 +66,8 @@ risks of a plan · `design:design-critique` for a screen · `sales:handle-object
 negotiations · `brainstorming` for the alternative · a skill that grills a plan or an idea hard to stress-test it (e.g. `grilling`) · a source code security skill with proof of exploit (e.g. `find-security-vulnerabilities-in-code` by *strix*), at full tier: it needs the tool installed and mounts the code with write access, so use it only on a clean copy. **Domain expertise:** at full tier
 SNOW WHITE ⚪ gives it to you in the brief; use it to find the defects that only someone who knows the domain can see.
 
-**`nani-…` tools.** If the brief names one, open the `nani-strumenti` skill and read only the
-file `strumenti/<name>.md`. If the skill is missing, say so at the top of the report and carry on without it.
+**`dwarves-…` tools.** If the brief names one, open the `dwarves-tools` skill and read only the
+file `tools/<name>.md`. If the skill is missing, say so at the top of the report and carry on without it.
 
 ## In decision mode
 
