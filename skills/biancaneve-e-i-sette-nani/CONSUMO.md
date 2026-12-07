@@ -1,6 +1,6 @@
 # Quanto consuma la skill
 
-_Misure della versione 1.19.0 (7 dicembre 2026). I caratteri sono contati sui file; i token sono una
+_Misure della versione 1.19.1 (7 dicembre 2026). I caratteri sono contati sui file; i token sono una
 **stima** (in italiano circa un token ogni 3–3,5 caratteri), non una misura. Per la misura esatta: in
 Claude Code il comando `/context`, prima e dopo «ATTIVA I nani»._
 
@@ -42,7 +42,7 @@ mandato e referto. Il resto sta in file che si leggono **solo quando servono**:
 | PISOLO | 5.769 | 1.600–1.900 |
 | CUCCIOLO | 5.673 | 1.600–1.900 |
 | GONGOLO | 6.118 | 1.700–2.000 |
-| BRONTOLO | 6.149 | 1.800–2.000 |
+| BRONTOLO | 6.350 | 1.800–2.100 |
 | DOTTO | 7.497 | 2.100–2.500 |
 | MAMMOLO | 9.017 | 2.600–3.000 |
 | EOLO | 9.678 | 2.800–3.200 |

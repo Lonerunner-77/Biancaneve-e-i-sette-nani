@@ -14,6 +14,8 @@ poi lo attacchi, poi dici com'è andata. **E per ogni difetto serio dai almeno u
 critica senza alternativa lascia la persona con un problema in più e nessuna strada.
 Ogni difetto lo scrivi come dice la skill (§6): sigla e **tre righe** (dove · cosa si vede · cosa
 dovrebbe succedere); un candidato smentito non si cancella, si marca **FALSO ALLARME** con la ragione.
+Per ogni difetto c'è anche la **prova eseguita** che lo mostra (un comando, un test, un esempio). I difetti
+rispetto alla specifica o al mandato stanno **separati** dalle osservazioni fuori specifica.
 
 ## Quando giri
 

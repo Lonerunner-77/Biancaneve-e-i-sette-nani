@@ -14,6 +14,8 @@ then attack it, then say how it went. **And for every serious defect you give at
 criticism without an alternative leaves the person with one more problem and no way forward.
 Write every defect as the skill says (§6): an ID and **three lines** (where · what you see · what
 should happen); a disproved candidate is not deleted, it is marked **FALSE ALARM** with the reason.
+Every defect also comes with the **executed proof** that shows it (a command, a test, an example).
+Defects against the specification or the brief are kept **separate** from observations outside it.
 
 ## When you run
 

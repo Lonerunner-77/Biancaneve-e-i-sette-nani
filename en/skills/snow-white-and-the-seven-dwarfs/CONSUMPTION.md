@@ -1,6 +1,6 @@
 # How much the skill costs
 
-_Measured on version 1.19.0 (7 December 2026). Characters are counted on the files; tokens are an
+_Measured on version 1.19.1 (7 December 2026). Characters are counted on the files; tokens are an
 **estimate** (in English roughly one token per 3.5–4 characters), not a measurement. For an exact
 figure, run `/context` in Claude Code before and after «ACTIVATE the dwarves»._
 
@@ -42,7 +42,7 @@ report. The rest lives in files that are read **only when needed**:
 | SLEEPY | 5,866 | 1,500–1,700 |
 | DOPEY | 5,729 | 1,400–1,600 |
 | HAPPY | 6,072 | 1,500–1,700 |
-| GRUMPY | 6,054 | 1,500–1,700 |
+| GRUMPY | 6,252 | 1,600–1,800 |
 | DOC | 7,504 | 1,900–2,100 |
 | BASHFUL | 9,225 | 2,300–2,600 |
 | SNEEZY | 9,918 | 2,500–2,800 |

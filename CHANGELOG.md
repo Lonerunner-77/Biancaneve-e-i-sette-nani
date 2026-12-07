@@ -1,5 +1,11 @@
 # Cronologia
 
+## 1.19.1 — 7 dicembre 2026
+
+- **BRONTOLO (GRUMPY):** ogni difetto porta la prova eseguita che lo mostra, e i difetti rispetto alla
+  specifica stanno separati dalle osservazioni fuori specifica. È il formato del revisore a contesto
+  pulito che ha funzionato nella prova del 7 dicembre.
+
 ## 1.19.0 — 7 dicembre 2026 (con `nani-strumenti` e `dwarves-tools` 1.2.1)
 
 - **I cappelli in un file a parte.** La sezione «In modalità decisoria» di ogni scheda (in inglese «In

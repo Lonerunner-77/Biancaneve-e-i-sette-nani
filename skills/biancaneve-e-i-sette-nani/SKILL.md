@@ -6,7 +6,7 @@ license: "Proprietaria, tutti i diritti riservati (vedi LICENSE)"
 
 # Biancaneve e i sette nani — squadra di agenti con controllo proporzionato
 
-_Versione 1.19.0 · © 2026 Lonerunner-77, tutti i diritti riservati (vedi `LICENSE`)._
+_Versione 1.19.1 · © 2026 Lonerunner-77, tutti i diritti riservati (vedi `LICENSE`)._
 
 Sette agenti, **un ruolo fisso ciascuno e un oggetto solo**, guidati da BIANCANEVE. Nessun ruolo
 generico: un agente senza oggetto o non lo chiama nessuno, o diventa il posto dove si scarica ciò
