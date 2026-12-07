@@ -1,0 +1,58 @@
+Biancaneve e i sette nani
+Copyright (c) 2026 Lonerunner-77. Tutti i diritti riservati.
+
+LICENZA PROPRIETARIA
+
+1. Questo materiale è di proprietà dell'autore: la skill, le schede, i modelli, le regole, i testi
+   e gli script di questa repository, salvo le parti di terzi elencate al punto 4.
+
+2. Senza il permesso scritto dell'autore non è consentito copiare, modificare, distribuire,
+   pubblicare, concedere in licenza o vendere questo materiale, in tutto o in parte.
+
+3. Chi riceve questo materiale dall'autore lo usa alle condizioni concordate con l'autore al
+   momento della consegna o dell'acquisto. Per chiedere un permesso si usa il contatto indicato
+   dall'autore alla consegna.
+
+3-bis. Uso normale. Chi ha ricevuto il materiale può fare, dentro i propri progetti, le copie e
+   gli adattamenti che la skill stessa prevede: installare la skill e le schede, copiare e riempire
+   i modelli, creare e aggiornare i file della memoria, adattare il file dei principi per chi
+   costruisce. Questi file restano nei progetti di chi li ha creati; non danno il diritto di
+   ridistribuire la skill.
+
+3-ter. Uso personale gratuito. Chiunque può scaricare gratuitamente questo materiale dalla
+   repository pubblica e usarlo per uso personale, facendo le copie e gli adattamenti descritti al
+   punto 3-bis. L'uso personale non dà il diritto di ridistribuire, pubblicare o vendere il
+   materiale, nemmeno modificato.
+
+4. Parti di terzi. La cartella strumenti/ contiene strumenti derivati da:
+   - oh-my-claudecode, Copyright (c) 2025 Yeachan Heo, licenza MIT
+     (testo in strumenti/LICENSE-OMC.txt);
+   - pstack e pstack-claude, Copyright (c) 2026 Lauren Tan, Copyright (c) 2026 Michael Denyer,
+     licenza MIT (testo in strumenti/LICENSE-PSTACK.txt).
+   Per quelle parti valgono le loro licenze, i cui testi restano nel pacchetto. L'adattamento e le
+   modifiche sono dell'autore e seguono questa licenza.
+   Il file skills/biancaneve-e-i-sette-nani/regole/karpathy.md è la traduzione in italiano, con
+   adattamenti, del file CLAUDE.md del progetto andrej-karpathy-skills di forrestchang
+   (https://github.com/forrestchang/andrej-karpathy-skills), che dichiara la licenza MIT. Per quella
+   parte vale la licenza MIT (testo in
+   skills/biancaneve-e-i-sette-nani/LICENSE-KARPATHY-SKILLS.txt).
+
+5. Il materiale è fornito «così com'è», senza garanzie di alcun tipo, esplicite o implicite. Nei
+   limiti consentiti dalla legge, l'autore non risponde dei danni che derivano dal suo uso.
+
+6. Le versioni fino alla 1.4.1 erano accompagnate dalla licenza MIT. Chi le ha ricevute con quella
+   licenza può continuare a usarle a quelle condizioni. Questa licenza vale dalla versione 1.5.0.
+
+---
+
+ENGLISH SUMMARY (the Italian text above prevails)
+
+Copyright (c) 2026 Lonerunner-77. All rights reserved. No part of this material may be copied,
+modified, distributed, published, sublicensed or sold without the author's written permission.
+Recipients may use it under the terms agreed with the author at delivery or purchase, and may make
+the copies and adaptations the skill itself calls for inside their own projects. Anyone may download it free of charge from the public repository and use it for personal
+use, with the same copies and adaptations; this does not allow redistributing, publishing or
+selling it, modified or not. Third-party
+components in strumenti/ remain under their own MIT licenses (see strumenti/LICENSE-OMC.txt and
+strumenti/LICENSE-PSTACK.txt). Provided "as is", without warranty of any kind. Versions up to
+1.4.1 were released under the MIT License and remain so for those who received them.

@@ -1,0 +1,13 @@
+name: Controllo del pacchetto
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # serve tutta la storia: check.py guarda gli indirizzi di ogni commit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/check.py

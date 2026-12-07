@@ -1,0 +1,50 @@
+Biancaneve e i sette nani
+Copyright (c) 2026 Lonerunner-77. Tutti i diritti riservati.
+
+LICENZA PROPRIETARIA
+
+1. Questo materiale è di proprietà dell'autore: la skill, le schede, i modelli, le regole e i
+   testi di questa cartella, salvo la parte di terzi indicata al punto 5.
+
+2. Senza il permesso scritto dell'autore non è consentito copiare, modificare, distribuire,
+   pubblicare, concedere in licenza o vendere questo materiale, in tutto o in parte.
+
+3. Chi riceve questo materiale dall'autore lo usa alle condizioni concordate con l'autore al
+   momento della consegna o dell'acquisto. Per chiedere un permesso si usa il contatto indicato
+   dall'autore alla consegna.
+
+4. Uso normale. Chi ha ricevuto il materiale può fare, dentro i propri progetti, le copie e gli
+   adattamenti che la skill stessa prevede: installare la skill e le schede, copiare e riempire i
+   modelli, creare e aggiornare i file della memoria, adattare il file dei principi per chi
+   costruisce. Questi file restano nei progetti di chi li ha creati; non danno il diritto di
+   ridistribuire la skill.
+
+4-bis. Uso personale gratuito. Chiunque può scaricare gratuitamente questo materiale dalla
+   repository pubblica e usarlo per uso personale, facendo le copie e gli adattamenti descritti al
+   punto 4. L'uso personale non dà il diritto di ridistribuire, pubblicare o vendere il
+   materiale, nemmeno modificato.
+
+5. Parte di terzi. Il file regole/karpathy.md è la traduzione in italiano, con adattamenti, del
+   file CLAUDE.md del progetto andrej-karpathy-skills di forrestchang
+   (https://github.com/forrestchang/andrej-karpathy-skills), che dichiara la licenza MIT e nasce da
+   osservazioni di Andrej Karpathy. Per quella parte vale la licenza MIT (testo in
+   LICENSE-KARPATHY-SKILLS.txt). La traduzione e gli adattamenti seguono questa licenza.
+
+6. Il materiale è fornito «così com'è», senza garanzie di alcun tipo, esplicite o implicite. Nei
+   limiti consentiti dalla legge, l'autore non risponde dei danni che derivano dal suo uso.
+
+7. Le versioni fino alla 1.4.1 erano accompagnate dalla licenza MIT. Chi le ha ricevute con quella
+   licenza può continuare a usarle a quelle condizioni. Questa licenza vale dalla versione 1.5.0.
+
+---
+
+ENGLISH SUMMARY (the Italian text above prevails)
+
+Copyright (c) 2026 Lonerunner-77. All rights reserved. No part of this material may be copied,
+modified, distributed, published, sublicensed or sold without the author's written permission.
+Recipients may use it under the terms agreed with the author, and may make the copies and
+adaptations the skill itself calls for inside their own projects. Anyone may download it free of charge from the public repository and use it for personal
+use, with the same copies and adaptations; this does not allow redistributing, publishing or
+selling it, modified or not. The file regole/karpathy.md is a
+translation of a third-party MIT-licensed text (see LICENSE-KARPATHY-SKILLS.txt). Provided "as is",
+without warranty of any kind. Versions up to 1.4.1 were released under the MIT License.

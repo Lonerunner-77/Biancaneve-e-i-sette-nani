@@ -1,0 +1,24 @@
+{
+  "name": "biancaneve-e-i-sette-nani",
+  "owner": {
+    "name": "Lonerunner-77"
+  },
+  "description": "Biancaneve e i sette nani: sette agenti con ruoli fissi, controllo proporzionato al danno, modalità decisoria e memoria su file, in italiano e in inglese. Più nani-strumenti, undici strumenti facoltativi. / Snow White and the Seven Dwarfs: seven agents with fixed roles, in Italian and English.",
+  "plugins": [
+    {
+      "name": "biancaneve-e-i-sette-nani",
+      "source": "./",
+      "description": "Sette agenti con ruoli fissi guidati da BIANCANEVE: chi fa non è mai chi controlla. Tre fasce di controllo, sei cappelli +1, memoria su file. Edizione italiana: installa questa oppure quella inglese, non entrambe."
+    },
+    {
+      "name": "snow-white-and-the-seven-dwarfs",
+      "source": "./en",
+      "description": "English edition: seven agents with fixed roles led by SNOW WHITE. The builder never checks their own work. Three tiers of checks, six thinking hats +1, memory on files. Install this or the Italian plugin, not both."
+    },
+    {
+      "name": "nani-strumenti",
+      "source": "./strumenti",
+      "description": "Una skill facoltativa con undici strumenti per i nani, dieci derivati da oh-my-claudecode (MIT): verifica, sicurezza, prove, semplificazione, conflitti fra rami, lettura dei siti con Firecrawl. Si apre solo quando la chiede un nano."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+nani-strumenti
+Copyright (c) 2026 Lonerunner-77 per l'adattamento e le modifiche. Tutti i diritti riservati.
+
+1. Gli strumenti derivano da:
+   - oh-my-claudecode, Copyright (c) 2025 Yeachan Heo, licenza MIT (testo in LICENSE-OMC.txt);
+   - pstack e pstack-claude, Copyright (c) 2026 Lauren Tan, Copyright (c) 2026 Michael Denyer,
+     licenza MIT (testo in LICENSE-PSTACK.txt).
+   Per quelle parti valgono le loro licenze, i cui testi restano in questa cartella.
+
+2. L'adattamento, le sezioni «Come la usa …», l'indice e le note sono dell'autore. Senza il suo
+   permesso scritto non è consentito copiarli, modificarli, distribuirli, pubblicarli o venderli.
+
+3. Chi riceve questo pacchetto dall'autore lo usa alle condizioni concordate con l'autore al
+   momento della consegna o dell'acquisto.
+
+3-bis. Uso personale gratuito. Chiunque può scaricare gratuitamente questo pacchetto dalla
+   repository pubblica e usarlo per uso personale, installandolo e aprendone gli strumenti dentro i
+   propri progetti. L'uso personale non dà il diritto di ridistribuire, pubblicare o vendere il
+   pacchetto, nemmeno modificato.
+
+4. Il materiale è fornito «così com'è», senza garanzie di alcun tipo. Nei limiti consentiti dalla
+   legge, l'autore non risponde dei danni che derivano dal suo uso.
+
+5. Le versioni fino alla 1.0.1 avevano le modifiche sotto licenza MIT. Chi le ha ricevute con
+   quella licenza può continuare a usarle a quelle condizioni.
+
+ENGLISH SUMMARY (the Italian text prevails): adaptation and modifications (c) 2026 Lonerunner-77,
+all rights reserved; free personal use allowed, no redistribution or sale; upstream components remain under their MIT licenses (LICENSE-OMC.txt,
+LICENSE-PSTACK.txt); provided "as is", without warranty.
