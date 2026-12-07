@@ -5,7 +5,7 @@
 🇮🇹 Italiano · 🇬🇧 [Read in English](README.en.md)
 
 [![Licenza](https://img.shields.io/badge/licenza-proprietaria-lightgrey.svg)](LICENSE)
-[![Versione](https://img.shields.io/badge/versione-1.16.0-blue.svg)](CHANGELOG.md)
+[![Versione](https://img.shields.io/badge/versione-1.17.0-blue.svg)](CHANGELOG.md)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#1-claude-code--come-plugin-consigliato)
 [![claude.ai](https://img.shields.io/badge/claude.ai-skill-purple.svg)](#2-claudeai--come-skill)
 [![Lingue](https://img.shields.io/badge/lingue-italiano%20%7C%20english-white.svg)](#quale-edizione)

@@ -6,7 +6,7 @@ license: "Proprietary, all rights reserved (see LICENSE)"
 
 # Snow White and the seven dwarfs — a team of agents with proportionate checks
 
-_Version 1.16.0 · © 2026 Lonerunner-77, all rights reserved (see `LICENSE`)._
+_Version 1.17.0 · © 2026 Lonerunner-77, all rights reserved (see `LICENSE`)._
 
 Seven agents, **one fixed role each and a single focus**, led by SNOW WHITE. No generic
 role: an agent with no focus is either never called on, or becomes the dumping ground for everything

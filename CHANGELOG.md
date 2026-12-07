@@ -1,5 +1,18 @@
 # Cronologia
 
+## 1.17.0 — 7 dicembre 2026
+
+- **EOLO più leggero e più chiaro.** La scheda di EOLO (in inglese SNEEZY) passa da 15.856 a 11.408
+  caratteri. L'inizio dice in tre punti cosa fa. Un richiamo forte, «Prima di ogni lavoro», gli dice di
+  leggere sempre `regole/skill-dei-nani.md`, gli mette davanti la tabella degli strumenti di
+  `nani-strumenti` da consigliare a ogni nano e gli chiede di guardare il costo in token (`CONSUMO.md`)
+  prima di consigliare.
+- **File nuovo `regole/skill-eolo.md`** (in inglese `rules/sneezy-skills.md`): la lista da assegnare
+  all'occorrenza e le skill di EOLO con le loro condizioni. Lo legge solo EOLO, solo quando serve. In
+  fondo, in archivio, la tabella che ripeteva `regole/skill-dei-nani.md`, marcata SUPERATA.
+- Corretto il nome della regola di GONGOLO nella vecchia tabella (`CLAUDE-carpathy.md` → `regole/karpathy.md`).
+- Esce: niente. Resta: ruoli, fasce, catena di controllo, regole.
+
 ## 1.16.0 — 7 dicembre 2026
 
 - **Skill a strati, per consumare meno.** `SKILL.md` tiene solo il nucleo (avvio, ruoli, modalità, catena
