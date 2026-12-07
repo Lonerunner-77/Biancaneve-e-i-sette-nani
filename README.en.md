@@ -224,7 +224,7 @@ SNOW WHITE:  Single report
 Skill and seven agents together, updated with one command. In a Claude Code session:
 
 ```
-/plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani
+/plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani-the-perfect-agent-s-team
 /plugin install snow-white-and-the-seven-dwarfs@biancaneve-e-i-sette-nani
 /plugin install dwarves-tools@biancaneve-e-i-sette-nani
 ```
@@ -250,10 +250,10 @@ skill states that the rule of two different heads is not met.
 ### 3. By hand, in one project only
 
 ```
-git clone https://github.com/Lonerunner-77/Biancaneve-e-i-sette-nani.git
+git clone https://github.com/Lonerunner-77/Biancaneve-e-i-sette-nani-the-perfect-agent-s-team.git
 mkdir -p .claude/skills .claude/agents
-cp -r Biancaneve-e-i-sette-nani/en/skills/snow-white-and-the-seven-dwarfs .claude/skills/
-cp Biancaneve-e-i-sette-nani/en/agents/*.md .claude/agents/
+cp -r Biancaneve-e-i-sette-nani-the-perfect-agent-s-team/en/skills/snow-white-and-the-seven-dwarfs .claude/skills/
+cp Biancaneve-e-i-sette-nani-the-perfect-agent-s-team/en/agents/*.md .claude/agents/
 ```
 
 ### 4. The extra tools: `dwarves-tools` (recommended)

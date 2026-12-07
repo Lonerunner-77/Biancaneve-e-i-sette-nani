@@ -1,7 +1,7 @@
 # dwarves-tools
 
 A single skill with eleven tools for the
-[«Snow White and the Seven Dwarfs»](https://github.com/Lonerunner-77/Biancaneve-e-i-sette-nani) team. Each
+[«Snow White and the Seven Dwarfs»](https://github.com/Lonerunner-77/Biancaneve-e-i-sette-nani-the-perfect-agent-s-team) team. Each
 tool was taken from [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)
 (© 2025 Yeachan Heo, MIT license), made self-contained and adapted to the dwarves' rules; `dwarves-firecrawl` was
 written specifically for the dwarves.
@@ -39,7 +39,7 @@ about security, conflicts and verification) it did not start on its own.
 **Installing in Claude Code**, from the same repository:
 
 ```
-/plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani
+/plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani-the-perfect-agent-s-team
 /plugin install dwarves-tools@biancaneve-e-i-sette-nani
 ```
 

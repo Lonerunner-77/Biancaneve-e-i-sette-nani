@@ -209,7 +209,7 @@ BIANCANEVE:  Referto unico
 Skill e sette agenti insieme, aggiornabili con un comando. In una sessione di Claude Code:
 
 ```
-/plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani
+/plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani-the-perfect-agent-s-team
 /plugin install biancaneve-e-i-sette-nani@biancaneve-e-i-sette-nani
 /plugin install nani-strumenti@biancaneve-e-i-sette-nani
 ```
@@ -235,10 +235,10 @@ che la regola delle due teste non è rispettata.
 ### 3. A mano, in un solo progetto
 
 ```
-git clone https://github.com/Lonerunner-77/Biancaneve-e-i-sette-nani.git
+git clone https://github.com/Lonerunner-77/Biancaneve-e-i-sette-nani-the-perfect-agent-s-team.git
 mkdir -p .claude/skills .claude/agents
-cp -r Biancaneve-e-i-sette-nani/skills/biancaneve-e-i-sette-nani .claude/skills/
-cp Biancaneve-e-i-sette-nani/agents/*.md .claude/agents/
+cp -r Biancaneve-e-i-sette-nani-the-perfect-agent-s-team/skills/biancaneve-e-i-sette-nani .claude/skills/
+cp Biancaneve-e-i-sette-nani-the-perfect-agent-s-team/agents/*.md .claude/agents/
 ```
 
 ### 4. Gli strumenti in più: `nani-strumenti` (consigliati)
@@ -350,7 +350,7 @@ in [`en/`](en/). Short version: seven agents with fixed roles led by SNOW WHITE;
 who builds never checks their own work; three tiers of checks; six thinking hats +1; memory on files.
 
 ```
-/plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani
+/plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani-the-perfect-agent-s-team
 /plugin install snow-white-and-the-seven-dwarfs@biancaneve-e-i-sette-nani
 ```
 

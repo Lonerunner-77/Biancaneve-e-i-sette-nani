@@ -1,7 +1,7 @@
 # nani-strumenti
 
 Una skill sola con undici strumenti per la squadra
-[«Biancaneve e i sette nani»](https://github.com/Lonerunner-77/Biancaneve-e-i-sette-nani). Ogni
+[«Biancaneve e i sette nani»](https://github.com/Lonerunner-77/Biancaneve-e-i-sette-nani-the-perfect-agent-s-team). Ogni
 strumento è stato preso da [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)
 (© 2025 Yeachan Heo, licenza MIT), reso autonomo e adattato alle regole dei nani; `nani-firecrawl` è
 scritto apposta per i nani.
@@ -39,7 +39,7 @@ su sicurezza, conflitti e verifica) non è partita da sola.
 **Installazione in Claude Code**, dalla stessa repository:
 
 ```
-/plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani
+/plugin marketplace add Lonerunner-77/Biancaneve-e-i-sette-nani-the-perfect-agent-s-team
 /plugin install nani-strumenti@biancaneve-e-i-sette-nani
 ```
 

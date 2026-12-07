@@ -109,7 +109,12 @@ if vietate.exists():
             SPIE.append((r"(?i)\b" + re.escape(w.strip()) + r"\b", "una parola vietata"))
 
 
+# Il nome del repository è lungo ma non è un dato personale: si toglie prima di cercare.
+NOME_REPO = "Biancaneve-e-i-sette-nani-the-perfect-agent-s-team"
+
+
 def cerca_spie(nome, testo):
+    testo = testo.replace(NOME_REPO, "")
     for regex, cosa in SPIE:
         m = re.search(regex, testo)
         if m:

@@ -5,6 +5,8 @@
 - **BRONTOLO (GRUMPY):** ogni difetto porta la prova eseguita che lo mostra, e i difetti rispetto alla
   specifica stanno separati dalle osservazioni fuori specifica. È il formato del revisore a contesto
   pulito che ha funzionato nella prova del 7 dicembre.
+- **Repository rinominato** in `Biancaneve-e-i-sette-nani-the-perfect-agent-s-team`: link dei README,
+  comandi di installazione e `plugin.json` aggiornati (il vecchio indirizzo reindirizza). Skill e zip invariati.
 
 ## 1.19.0 — 7 dicembre 2026 (con `nani-strumenti` e `dwarves-tools` 1.2.1)
 
