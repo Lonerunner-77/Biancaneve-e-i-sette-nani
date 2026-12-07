@@ -1,5 +1,16 @@
 # Cronologia
 
+## 1.16.0 — 7 dicembre 2026
+
+- **Skill a strati, per consumare meno.** `SKILL.md` tiene solo il nucleo (avvio, ruoli, modalità, catena
+  di controllo, fasce, regole di onestà, mandato e referto, dove gira); tre parti passano in file letti
+  quando servono, e al loro posto resta un riassunto con le regole che valgono sempre:
+  §8 in `regole/skill-dei-nani.md` (la legge EOLO prima di ogni lavoro), §9 in `regole/memoria.md`
+  (la prima volta in un progetto e prima di un handoff), §10–§13 in `regole/altri-usi.md`.
+  Stessa cosa nell'edizione inglese (`rules/dwarves-skills.md`, `rules/memory.md`, `rules/other-uses.md`).
+  `SKILL.md` passa da circa 30.000 a circa 16.500 caratteri.
+- Esce: niente. Resta: ruoli, fasce, catena di controllo, regole; i numeri dei paragrafi non cambiano.
+
 ## 1.15.0 — 6 dicembre 2026
 
 - **Edizione inglese.** Nuova cartella `en/` con la skill `snow-white-and-the-seven-dwarfs`, i sette

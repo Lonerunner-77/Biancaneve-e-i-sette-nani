@@ -6,7 +6,7 @@ license: "Proprietaria, tutti i diritti riservati (vedi LICENSE)"
 
 # Biancaneve e i sette nani — squadra di agenti con controllo proporzionato
 
-_Versione 1.15.0 · © 2026 Lonerunner-77, tutti i diritti riservati (vedi `LICENSE`)._
+_Versione 1.16.0 · © 2026 Lonerunner-77, tutti i diritti riservati (vedi `LICENSE`)._
 
 Sette agenti, **un ruolo fisso ciascuno e un oggetto solo**, guidati da BIANCANEVE. Nessun ruolo
 generico: un agente senza oggetto o non lo chiama nessuno, o diventa il posto dove si scarica ciò
@@ -197,151 +197,26 @@ se intervenire, svegliati da un evento o da un'attività pianificata. Pezzi, reg
 
 ## 8. Le skill di ogni nano
 
-**Precaricate** = scritte nel campo `skills:` della scheda: in Claude Code entrano nel nano all'avvio.
-**Su richiesta** = il nano le carica quando servono. I nomi sono quelli più comuni (plugin ufficiali
-Anthropic e raccolta *superpowers*); nel tuo ambiente possono mancare o avere un prefisso. ⚠️ Una skill
-precaricata che non è installata viene **saltata** (la documentazione parla di un avviso nel registro
-di debug, grado B): per questo EOLO controlla prima e lo scrive nel mandato.
-
-| Nano | Precaricate | Su richiesta, e regole |
-|---|---|---|
-| 🔴 DOTTO | `pdf` · `memory-management` | `regole/scrittura-chiara.md` (sempre) · `documentation` · `process-doc` · una skill di modellazione del dominio (es. `domain-modeling`): glossario e decisioni di architettura (ADR) · una skill di compressione del contesto per i riassunti (es. `context-compression`) · una skill che toglie dalla prosa i segni tipici dell'AI (es. `stop-slop`) |
-| 🟢 BRONTOLO | `code-review` | `security-review` · `risk-assessment` · `design-critique` · un'analisi critica delle idee (`critical-idea-analyst`) e un'analisi preventiva del fallimento (`premortem-engine`), se le hai · `code-review` al livello più alto **solo se la persona lo chiede** · una skill che interroga a fondo un piano o un'idea per stressarla (es. `grilling`) · una skill di sicurezza del codice sorgente con prova d'attacco (es. `find-security-vulnerabilities-in-code` di *strix*), in fascia piena: richiede lo strumento installato e monta il codice in scrittura, perciò solo su una copia pulita · `handle-objection` per le obiezioni nelle trattative · `review-contract` e `legal-risk-assessment` per contratti e impegni in fascia piena · `brainstorming` per proporre l'alternativa · una skill che prova a rompere un'interfaccia con i dati peggiori (es. `break-ui`) |
-| 🔵 MAMMOLO | `verification-before-completion` · `task-management` | `compliance-tracking` · `deploy-checklist` · `process-optimization` (solo nel giro settimanale) |
-| 🟠 GONGOLO | `test-driven-development` · `requesting-code-review` · `receiving-code-review` | `regole/karpathy.md` (sempre) · `systematic-debugging` · `writing-plans` + `executing-plans` · `system-design` · una skill per prototipi usa-e-getta su una domanda di design (es. `prototype`); lo prova PISOLO · `copywriting` per contenuti e testi di vendita · una skill di design delle interfacce che progetta, critica, rifinisce e anima (es. `impeccable`): esegue un programma scaricato e verificato, il suo installatore può aggiungere hook · una skill che impone la modifica più piccola e completa al codice (es. `ponytail`, MIT) |
-| 🟡 EOLO | — (è lui che carica e assegna) | `ToolSearch` e gli elenchi di connettori, plugin e skill · un connettore che cerca sul web, legge le pagine e prende dati strutturati (es. **Firecrawl**): EOLO lo prova e **lo passa a PISOLO** per leggere i siti; lavori lunghi a pagamento e termini dei fornitori di dati solo col sì della persona (strumento `nani-firecrawl`) · ricerca sul web · `vendor-review` · `skill-creator` · `find-skills` per cercare skill nuove nel catalogo pubblico (propone, non installa senza il sì della persona) · una skill che legge piattaforme chiuse in sola lettura (es. `agent-reach`: X, Reddit, YouTube, GitHub…), senza pubblicare; per i siti con login copia quello del Chrome, perciò solo con un account secondario e col sì della persona (scheda di EOLO) · un pentest gestito sul cloud senza Docker (es. `managed-pentesting-with-strix`): a pagamento e carica il codice sul servizio, lo decide la persona · una skill di ricerca su fonti primarie che salva i risultati in Markdown (es. `research`) · la documentazione aggiornata delle librerie (es. il server MCP `context7`) · una skill di analisi dei dati in entrata e uscita (es. `analytics`) · `long-horizon-prompting` per i prompt dei lavori lunghi |
-| 🟣 PISOLO | — | la lettura dei siti con il connettore che gli passa EOLO (es. Firecrawl, strumento `nani-firecrawl`) · `ux-copy` · `accessibility-review` · `user-research` · un browser automatico (`playwright`) · una skill video (es. `watch` di *claude-video*: in Claude Code sul computer; con dati personali solo in locale); per portare il video o i sottotitoli da una piattaforma, una skill di lettura come `agent-reach` · `cro` e `ab-testing` per proporre alternative e misurare quale funziona · una skill di UX che prova l'esperienza d'uso nel suo insieme (es. `ux-design-together`) |
-| 🩵 CUCCIOLO | `forecast` · `cash-flow-snapshot` · `idea-business-app-validator` per validare le idee di business (se l'hai) | `financial-statements` per conto economico e stato patrimoniale · `variance-analysis` per gli scostamenti · `statistical-analysis` · `analyze` · `pricing` per prezzi e pacchetti · `proposal-builder` per i preventivi |
-| ⚪ BIANCANEVE | — (è l'assistente principale) | `dispatching-parallel-agents` · `subagent-driven-development` · `status-report` · `regole/karpathy.md` quando scrive un piano · una skill per pianificare un lavoro troppo grande per una sessione come mappa di «ticket» di decisione (es. `wayfinder`): serve un issue tracker · `using-superpowers` per scegliere la fascia e chi lanciare · una skill che rende il ragionamento revisionabile mentre accade (es. `think-out-loud`) · la stessa skill al livello ultra, per contestare le richieste gonfiate (es. `ponytail`) |
-
-⚠️ **Tre regole sulle skill:**
-
-1. **Una skill che manca non ferma il nano: prosegue senza**, e lo scrive in cima al referto.
-2. **Una skill nuova si aggiunge solo con un oggetto preciso.** La propone EOLO; se va installata, è a
-   pagamento o dà accesso a dati nuovi, **la decide la persona**.
-3. **Le analisi lunghe** (analisi critica di un'idea, premortem) le usa BRONTOLO **in fascia piena** e
-   **nel cappello Nero**; fuori da lì partono solo su richiesta della persona.
+L'elenco delle skill di ogni nano, precaricate e su richiesta, sta in `regole/skill-dei-nani.md`: lo legge
+**EOLO prima di ogni lavoro** e BIANCANEVE quando scrive un mandato. Le tre regole valgono sempre:
+una skill che manca **non ferma il nano** (prosegue e lo scrive nel referto); una skill nuova la propone
+EOLO e, se va installata, è a pagamento o dà accesso a dati nuovi, **la decide la persona**; le analisi
+lunghe (analisi critica, premortem) solo in fascia piena e nel cappello Nero, o su richiesta.
 
 ## 9. Memoria, collegamenti e handoff
 
-### 9.0 La prima domanda: dove deposito i file?
+Il dettaglio sta in `regole/memoria.md` (§9.0–§9.4): BIANCANEVE lo legge **la prima volta in un
+progetto** e prima di un handoff; DOTTO ed EOLO lo seguono sempre. L'essenziale:
+- **§9.0** La prima volta si chiede **dove depositare i cinque file** (cartella del progetto, Google Drive,
+  SharePoint o OneDrive, altro); la risposta va nel `CLAUDE.md` e non si chiede più.
+- **§9.1** A ogni avvio si leggono STATO, CRONOLOGIA, DECISIONI e CLAUDE MEMORY: **la testata e ciò che
+  serve**, non tutto il file. DOTTO li aggiorna sempre, MAMMOLO li controlla.
+- **§9.2** **Non si cancella niente:** si marca SUPERATO; elimina solo la persona, a mano.
+- **§9.3** EOLO prova i collegamenti prima che parta un nano e **non si dà permessi da solo**.
+- **§9.4** La riga 1 di ogni handoff dice cosa leggere; ogni handoff ha la voce «KAIZEN MODE».
 
-**Il deposito è libero:** lo sceglie la persona, e la skill non ne presuppone nessuno. La prima volta in
-un progetto BIANCANEVE chiede, con queste opzioni:
+## 10–13. Fuori dal codice, nani in persona, progetto nuovo, origine
 
-| Deposito | Come si collega | Chi lo prepara |
-|---|---|---|
-| **La cartella del progetto** (disco o repository) | Nessun collegamento: file sul disco | DOTTO |
-| **Google Drive** | Connettore Google Drive (e Google Docs, se i file sono Doc) | EOLO lo chiede alla persona e lo prova |
-| **SharePoint o OneDrive** | Connettore Microsoft 365 | EOLO lo chiede alla persona e lo prova |
-| **Altro** (Notion, Dropbox, …) | Il connettore di quel servizio, se esiste | EOLO; se il connettore non c'è, si usa la cartella del progetto |
-
-I file da depositare sono **cinque**:
-
-1. `STATO.md` · 2. `CRONOLOGIA.md` · 3. `DECISIONI.md` · 4. `CLAUDE-MEMORY.md` — dai modelli in `modelli/memoria/`;
-5. `CLAUDE-carpathy.md` — copia di `regole/karpathy.md`, i principi di chi costruisce, che la persona
-   può adattare: da lì li legge GONGOLO.
-
-Poi:
-- **EOLO** chiede il collegamento, se serve, con il punto preciso dove la persona lo autorizza, e lo prova
-  con una lettura innocua. ⛔ Non si dà permessi da solo.
-- **DOTTO** crea i file **che mancano**; quelli che esistono già **non li sovrascrive**: li legge.
-- **DOTTO** scrive nel `CLAUDE.md` del progetto e in `CLAUDE-MEMORY.md` **dove sta ogni file** (percorso,
-  indirizzo o id). Da quel momento la domanda non si ripete.
-- ⚠️ **Sul deposito scelto vale la regola del SUPERATO** (§9.2). Se il servizio non permette di modificare
-  un file ma solo di caricarne uno nuovo, il vecchio si rinomina `SUPERATO GG-MM - <nome>`.
-
-### 9.1 I quattro file da leggere sempre
-
-| File | Cosa contiene | Come si scrive |
-|---|---|---|
-| **STATO.md** | Dove siamo: testata con ultimo aggiornamento, aperte, prossimo passo | DOTTO a ogni fine sessione. La testata vecchia si barra e si marca SUPERATA |
-| **CRONOLOGIA.md** | Tutto ciò che è stato fatto, in ordine, con la prova | DOTTO, **in cima** |
-| **DECISIONI.md** | L'albo delle decisioni e delle domande aperte | DOTTO: numero guardato, mai ricordato; il superato si marca SUPERATA |
-| **CLAUDE-MEMORY.md** | Lezioni, preferenze e collegamenti che valgono oltre il progetto | DOTTO, in cima |
-
-I modelli stanno in `modelli/memoria/`. Dove sta ciascuno lo dice il deposito scelto (§9.0), scritto nel `CLAUDE.md`.
-
-- **BIANCANEVE li legge a ogni avvio**, prima di scrivere i mandati.
-- ⚠️ **«Leggere» vuol dire la parte che serve, non tutto il file.** Questi file crescono: su un
-  progetto vero STATO e DECISIONI hanno superato i 350 KB, circa 100.000 token ciascuno. Si legge
-  sempre la **testata** (e l'ultima voce di CRONOLOGIA), e nel resto si cerca ciò che riguarda il lavoro.
-- **DOTTO li aggiorna sempre:** a ogni decisione (DECISIONI), a ogni azione chiusa (CRONOLOGIA), a fine
-  sessione (STATO, e CLAUDE MEMORY se c'è una lezione nuova).
-- **MAMMOLO li controlla:** CRONOLOGIA e DECISIONI dicono il vero? Ogni azione dichiarata fatta è fatta?
-
-### 9.2 DOTTO: non si cancella niente, si marca SUPERATO
-- Vale per i file del progetto e per ogni memoria esterna collegata (Google Drive, SharePoint, Notion…).
-- ⛔ **Non si cancella niente.** Una decisione superata si marca **SUPERATA**; un file da sostituire si
-  rinomina `SUPERATO GG-MM - <nome>` e poi si crea il nuovo con il nome di prima; nei documenti
-  condivisi si aggiunge o si marca, mai si toglie.
-- **La regola è anche tecnica:** a DOTTO non si dà lo strumento del cestino o della cancellazione.
-- Prima di modificare si legge la versione attuale: altre sessioni ci scrivono.
-- Nel referto, **ogni file toccato** con nome e indirizzo, perché MAMMOLO possa rifare i passi.
-- **La cartella «da eliminare».** Ogni progetto ne ha una, nel deposito scelto. Ogni tanto, o su
-  richiesta, DOTTO elenca i file SUPERATO con la data. La persona sceglie; **solo dopo il suo sì** DOTTO
-  sposta quelli scelti in «da eliminare» (se la cartella manca, la crea). Da lì li elimina la persona, a
-  mano. Nessun nano cestina.
-
-### 9.3 EOLO tiene accesi i collegamenti e assegna le skill
-Prima che BIANCANEVE lanci un nano che usa servizi esterni, EOLO:
-1. **Legge la scheda** del nano: ci sono gli strumenti e le skill che il lavoro chiede? (Per PISOLO che
-   prova un sito: il connettore per leggere le pagine, es. Firecrawl.)
-2. **Li prova** con una chiamata innocua in sola lettura. Uno strumento dichiarato non è uno strumento
-   che funziona.
-3. **Li riattiva** se mancano: strumento «differito» → `ToolSearch`; scheda cambiata dopo l'avvio →
-   sessione nuova; connettore scollegato o permesso mancante (Drive, **SharePoint**, che passa dal
-   connettore Microsoft 365) → **lo chiede alla persona**, con il punto preciso dove si collega.
-   ⛔ **EOLO non si dà permessi da solo e non tocca le impostazioni dei permessi.**
-4. **Carica e assegna le skill aggiuntive** che il lavoro chiede, una per riga col perché: attiva ciò
-   che è installato; ciò che va installato lo propone alla persona. **Il precaricamento può non
-   avvenire** (skill non installata, nome diverso): per questo EOLO tiene a mente, nella sua scheda,
-   **quali skill consigliare a ogni nano** e le propone a ogni lavoro.
-5. Scrive nel mandato del nano **quali strumenti e skill ha e quali no**, prima che parta.
-
-### 9.4 La prima riga di ogni handoff dice cosa leggere
-- A fine sessione DOTTO scrive l'handoff (`modelli/handoff.md`). La **riga 1**, prima anche del titolo, è:
-  > 📖 **PRIMA DI TUTTO, LEGGI:** [istruzioni del progetto] · STATO · CRONOLOGIA · DECISIONI · CLAUDE MEMORY · [piano di lavoro] · l'ultimo handoff · la skill `biancaneve-e-i-sette-nani`. Se un collegamento manca, fermati: EOLO lo riattiva (§9.3).
-- Ogni handoff, anche quello di PAUSA, ha la voce **«KAIZEN MODE»**: consigli tratti dalla sessione appena chiusa
-  per le prossime, prima l'efficacia e poi il risparmio di token a parità di risultato. Ogni sessione deve essere
-  migliore della precedente. **DOTTO la scrive; la parte «Risparmio» la dà MAMMOLO**, che vede tutto il
-  processo (fatto, costo stimato, cosa fare la prossima volta); MAMMOLO controlla anche che la voce ci sia.
-- La **riga 1** è **uguale in tutti gli handoff dello stesso progetto** e sta nel `CLAUDE.md`. **DOTTO la
-  scrive; MAMMOLO controlla che ci sia** e che i file nominati esistano.
-
-## 10. I nani fuori dal codice — stesso verbo, oggetto diverso
-
-| Nano | Codice | Trattativa commerciale | Libro o contenuti | Decisione economica |
-|---|---|---|---|---|
-| 🔴 DOTTO registra | Albo delle decisioni | Condizioni concordate, parole esatte dell'altra parte | Versioni del testo, scelte editoriali | Ipotesi e dati usati |
-| 🟢 BRONTOLO rompe | Sicurezza, difetti, e l'alternativa | Obiezioni, clausole deboli, cosa fa saltare l'accordo, e la proposta alternativa | Errori, rischi per il pubblico, diritti d'autore | Lo scenario peggiore, e il piano B |
-| 🔵 MAMMOLO controlla | Che la catena sia rispettata, e che «fatto» sia fatto | Che le condizioni dette siano quelle scritte | Che le versioni siano in ordine | Che le ipotesi siano quelle registrate |
-| 🟠 GONGOLO costruisce | Il codice | Proposta, presentazione, bozza di accordo | Testi, schede, impaginato | Il piano |
-| 🟡 EOLO collega | Servizi, dati in entrata e uscita | Documenti e requisiti dell'altra parte | Editore, stampa, distribuzione | Banca, fisco, contratti |
-| 🟣 PISOLO prova | Apre le schermate: difetti e pregi | Rilegge la proposta come chi la riceve | Prova il prodotto con utenti veri | Simula il primo anno |
-| 🩵 CUCCIOLO conta | Costi dei servizi | Margini, pareggio, provvigioni | Costo di produzione, prezzo, diritti | Rendimento, pareggio, costo opportunità |
-
-## 11. «Nani in persona» — le persone in gioco
-
-**Si attiva solo con le parole «nani in persona [tema]».** Ogni passaggio impersona **una persona
-toccata dalla decisione** e risponde a tre domande: **cosa vuole** · **cosa teme**, anche se non lo
-dirà · **cosa le fa dire no**. ⚠️ **Grado D, sempre.** Il passaggio si chiude con **le domande da
-fare alla persona vera**. Fasce e catena restano attive.
-
-## 12. Come si porta lo schema su un progetto nuovo
-
-1. **Si scelgono i nani che servono davvero.** Sette è il massimo, non un obbligo.
-2. **Si scrive il `CLAUDE.md` del progetto** da `modelli/CLAUDE-progetto-nani.md`, con i percorsi dei
-   quattro file della memoria. Quando `CLAUDE.md` e una scheda si contraddicono, **vince il `CLAUDE.md`**.
-3. **Si chiede dove depositare i cinque file** (§9.0) e si creano quelli che mancano.
-4. **Se non si usa il plugin**, si copiano le schede dei nani in `.claude/agents/` (non quella di BIANCANEVE).
-5. ⚠️ **Si datano, e si riscrivono insieme.** Su un progetto vero le schede sono rimaste otto giorni a
-   dire il falso dopo un cambio di ruoli. **Quando un ruolo cambia, la scheda si riscrive subito.**
-
-## 13. Da dove viene
-
-Nato su un progetto vero di app, fra agosto e settembre 2026. L'idea dei ruoli fissi viene dai **sei
-cappelli per pensare** di De Bono, che in modalità operativa reggono solo su tre ruoli (il nero che
-attacca, il bianco che registra, il blu che guarda il processo): gli altri nani hanno un oggetto, non
-un modo di pensare. In modalità decisoria, dove non c'è niente da costruire, ogni nano torna a portare
-un cappello, più quello dei numeri.
+In `regole/altri-usi.md`, da leggere quando serve: **§10** i nani fuori dal codice (trattative,
+contenuti, decisioni economiche: stesso verbo, oggetto diverso) · **§11** «nani in persona [tema]», che
+si attiva solo con queste parole · **§12** come si porta lo schema su un progetto nuovo · **§13** da dove viene.
