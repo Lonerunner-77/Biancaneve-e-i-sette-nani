@@ -55,7 +55,6 @@ The templates are in `templates/memory/`. Where each one is kept depends on the 
 - ⛔ **Nothing is deleted.** A superseded decision is marked **SUPERSEDED**; a file to be replaced is
   renamed `SUPERSEDED DD-MM - <name>`, then the new one is created under the old name; in shared
   documents you add or mark, never remove.
-- **The rule is also technical:** DOC is not given the trash or delete tool.
 - Before editing, read the current version: other sessions write to it too.
 - In the report, list **every file touched**, with name and address, so that BASHFUL can retrace the steps.
 - **The «to delete» folder.** Every project has one, in the chosen file store. From time to time, or on

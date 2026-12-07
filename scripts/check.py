@@ -207,6 +207,12 @@ for cartella, richiesti, manifest in (
     if f"_Versione {v}" not in testo and f"_Version {v}" not in testo:
         errors.append(f"{cartella.relative_to(ROOT)}/SKILL.md: non dichiara la versione {v} di {manifest}")
 
+# 5d. Coerenza interna: skill precaricate, rimandi ai paragrafi e ai file (scripts/coerenza.py)
+sys.path.insert(0, str(ROOT / "scripts"))
+import coerenza
+for cartella in (SKILL, EN):
+    errors.extend(f"{cartella.relative_to(ROOT)}: {e}" for e in coerenza.controlla(cartella))
+
 # 6. Manifest, catalogo e versioni
 orfani = sorted(p.name for p in (ROOT / "dist").iterdir() if p.name not in {"biancaneve-e-i-sette-nani.zip", "snow-white-and-the-seven-dwarfs.zip", "nani-strumenti.zip", "dwarves-tools.zip"})
 if orfani:

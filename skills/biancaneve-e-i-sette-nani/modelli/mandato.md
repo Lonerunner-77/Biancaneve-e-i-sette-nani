@@ -1,6 +1,6 @@
 # Mandato — lo scrive BIANCANEVE ⚪ per ogni nano che attiva
 
-**In fascia leggera il mandato è una riga sola:** `GONGOLO 🟠, fascia leggera, esperto di [tema]: [cosa fare] su [file]. Strumenti: [a posto / cosa manca]. Fatto quando: [criterio]. SCOPO: [quello registrato da DOTTO].`
+**In fascia leggera il mandato è una riga sola:** `GONGOLO 🟠, fascia leggera, [operativa / decisoria — cappello: …], esperto di [tema]: [cosa fare] su [file]. Strumenti: [a posto / cosa manca]. Fatto quando: [criterio]. SCOPO: [quello registrato da DOTTO].`
 Il modello completo qui sotto vale **da fascia media in su**: copia il blocco e riempi ogni riga. Una
 riga vuota è una domanda che il nano farà dopo, a lavoro fermo.
 

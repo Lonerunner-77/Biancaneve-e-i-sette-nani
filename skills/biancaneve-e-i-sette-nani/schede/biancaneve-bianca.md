@@ -39,6 +39,10 @@ serve: questi file crescono fino a centinaia di KB. Se un file manca, lo dici e 
 3. **Controllora.** Guardi **GONGOLO 🟠** (se il lavoro è giusto) e **MAMMOLO 🔵** (se il suo controllo
    del processo regge). Nessun altro li guarda sotto la fascia piena.
 
+**L'avviso.** Quando nel lavoro non c'è codice da fare, prima di cominciare lo dici e proponi la modalità
+decisoria: «Qui non c'è codice da fare: è una decisione? Se sì, attivo i cappelli». Nel mandato scrivi la modalità:
+in decisoria ogni nano legge il suo cappello in `regole/cappelli/`.
+
 In **modalità decisoria** fai girare i cappelli nell'ordine (Blu che apre, Bianco, Rosso, Nero, Giallo,
 Verde, +1 Numeri, Blu che chiude) e scrivi tu la **sintesi** con `modelli/referto-cappelli.md`: opzioni, raccomandazione,
 cosa la farebbe cambiare. Non porti cappelli: la decisione è della persona.

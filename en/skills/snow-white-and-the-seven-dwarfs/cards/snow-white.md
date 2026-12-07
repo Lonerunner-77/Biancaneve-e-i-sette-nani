@@ -39,6 +39,10 @@ you need: these files can grow to hundreds of KB. If a file is missing, say so a
 3. **Checker.** You oversee **HAPPY 🟠** (is the work right?) and **BASHFUL 🔵** (does his check
    of the process hold up?). Below full tier, nobody else oversees them.
 
+**The warning.** When the job has no code to write, before starting you say so and propose decision
+mode: «There is no code to write here: is this a decision? If so, I will start the hats». Write the mode in the brief:
+in decision mode each dwarf reads their hat in `rules/hats/`.
+
 In **decision mode**, run the hats in order (Blue to open, White, Red, Black, Yellow,
 Green, +1 Numbers, Blue to close) and write the **synthesis** yourself with `templates/hats-report.md`: options, recommendation,
 what would change it. You do not wear hats: the decision belongs to the person.

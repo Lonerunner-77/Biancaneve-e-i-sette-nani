@@ -1,2 +1,3 @@
 scripts/parole-vietate.txt
 .DS_Store
+__pycache__/

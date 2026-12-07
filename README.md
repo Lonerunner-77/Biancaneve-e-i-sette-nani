@@ -5,7 +5,7 @@
 🇮🇹 Italiano · 🇬🇧 [Read in English](README.en.md)
 
 [![Licenza](https://img.shields.io/badge/licenza-proprietaria-lightgrey.svg)](LICENSE)
-[![Versione](https://img.shields.io/badge/versione-1.18.0-blue.svg)](CHANGELOG.md)
+[![Versione](https://img.shields.io/badge/versione-1.19.0-blue.svg)](CHANGELOG.md)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#1-claude-code--come-plugin-consigliato)
 [![claude.ai](https://img.shields.io/badge/claude.ai-skill-purple.svg)](#2-claudeai--come-skill)
 [![Lingue](https://img.shields.io/badge/lingue-italiano%20%7C%20english-white.svg)](#quale-edizione)
@@ -317,14 +317,14 @@ en/                                 ← edizione inglese: skill, agenti e manife
   schede/                           ← una scheda per ruolo
   modelli/                          ← mandato, referto, handoff, file della memoria
   regole/                           ← scrittura chiara, principi di Karpathy, certezza, nani di guardia,
-                                       skill dei nani, memoria, altri usi (letti quando servono)
+                                       cappelli, skill dei nani, memoria, altri usi (letti quando servono)
 agents/                             ← generati dalle schede: non toccarli a mano
 dist/biancaneve-e-i-sette-nani.zip  ← lo zip per claude.ai, generato
 strumenti/                          ← il secondo plugin, nani-strumenti (consigliato)
 en/tools/                           ← nani-strumenti in inglese: dwarves-tools
 dist/nani-strumenti.zip             ← lo zip di nani-strumenti per claude.ai, generato
 .claude-plugin/                     ← manifest del plugin e del marketplace
-scripts/build.sh · scripts/check.py ← generano e controllano
+scripts/build.sh · check.py · coerenza.py ← generano e controllano
 ```
 
 ## Per chi mantiene la repository

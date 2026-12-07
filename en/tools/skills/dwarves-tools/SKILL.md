@@ -6,13 +6,13 @@ license: "Proprietary (see LICENSE); third-party components under the MIT licens
 
 # dwarves-tools — the dwarves' toolbox
 
-_Version 1.2.0._
+_Version 1.2.1._
 
 Eleven tools for the «Snow White and the Seven Dwarfs» team, one per file. This file is only
 the index: the instructions are in the files in the `tools/` folder. **It is the dwarves' toolbox:**
 SNEEZY 🟡 recommends it in the briefs, and without it BASHFUL, GRUMPY, HAPPY, SNEEZY and SLEEPY work
 without their tools. Cost: this index about 1,400–1,600 tokens, then only the tool's file
-(1,200–6,300).
+(1,200–6,200).
 
 Derived from oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode), © 2025 Yeachan Heo,
 MIT license (text in `LICENSE-OMC.txt`, in this folder). Three tools (`dwarves-blast-radius`,

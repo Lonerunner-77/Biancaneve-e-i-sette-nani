@@ -1,6 +1,6 @@
 {
   "name": "dwarves-tools",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "English edition of nani-strumenti: one skill with eleven tools for the «Snow White and the Seven Dwarfs» team, ten derived from oh-my-claudecode (MIT) and one for reading websites with Firecrawl. Recommended, not preloaded: it opens only when a dwarf asks for it, and the dwarf reads only the file of its tool.",
   "author": {
     "name": "Lonerunner-77"

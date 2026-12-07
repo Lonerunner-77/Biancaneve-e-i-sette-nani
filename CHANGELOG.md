@@ -1,5 +1,35 @@
 # Cronologia
 
+## 1.19.0 — 7 dicembre 2026 (con `nani-strumenti` e `dwarves-tools` 1.2.1)
+
+- **I cappelli in un file a parte.** La sezione «In modalità decisoria» di ogni scheda (in inglese «In
+  decision mode») passa in `regole/cappelli/<scheda>.md` (in inglese `rules/hats/<card>.md`), con il
+  testo identico. Nella scheda restano il nome del cappello e un richiamo forte: leggerlo prima di
+  cominciare, solo in modalità decisoria. In modalità operativa le sette schede pesano circa 13.500
+  caratteri in meno.
+- **L'avviso di BIANCANEVE.** Quando nel lavoro non c'è codice da fare, prima di cominciare lo dice e
+  propone la modalità decisoria: «Qui non c'è codice da fare: è una decisione? Se sì, attivo i
+  cappelli». Nell'avvio rapido (§0), in §2 e nella sua scheda.
+- **Controllo di coerenza, `scripts/coerenza.py`,** chiamato anche da `scripts/check.py`: le skill
+  precaricate (campo `skills:`, riga «Skill — attive», riga «Precaricate», tabella di
+  `regole/skill-dei-nani.md`) devono coincidere; ogni rimando a un paragrafo (§) e a un file della
+  skill deve portare a qualcosa che esiste. Si può lanciare su qualunque copia della skill.
+- **Corretto:** CUCCIOLO (DOPEY) aveva tre elenchi diversi di skill precaricate. Ora la riga «attive»
+  e la tabella dicono `forecast` · `financial-statements`, come il campo `skills:` che le carica davvero;
+  `cash-flow-snapshot` e `idea-business-app-validator` passano fra quelle su richiesta.
+- **Tolta** in `regole/memoria.md` (§9.2) la riga «La regola è anche tecnica»: DOTTO ha il terminale,
+  quindi la regola di non cancellare è di comportamento, e la scheda lo dice già («nemmeno con un
+  comando del terminale»).
+- **Dopo il secondo controllo indipendente:** `coerenza.py` ora legge anche la riga «Precaricate»
+  scritta come punto elenco, la vuole uguale al campo `skills:` su tutto il paragrafo, controlla i
+  rimandi «§N» contro `SKILL.md` (e «`regole/x.md` §N» contro quel file) e accetta `skills: [a, b]`;
+  i limiti che restano sono scritti in cima al file. Il richiamo al cappello nomina la skill («se il
+  percorso è diverso, cercalo per nome»), perché l'agente lavora nella cartella del progetto. Il
+  mandato di una riga ha la modalità. Corretti in `CONSUMO.md` i numeri di `nani-strumenti` (erano della
+  1.17). README: `cappelli` e `coerenza.py`. `__pycache__/` in `.gitignore`.
+- **`nani-strumenti` / `dwarves-tools` 1.2.1:** il costo di uno strumento nell'indice era quello di prima
+  della 1.18.0; ora è misurato sui file (1.400–7.200 token; in inglese 1.200–6.200). Nient'altro cambia.
+
 ## 1.18.0 — 7 dicembre 2026 (con `nani-strumenti` e `dwarves-tools` 1.2.0)
 
 - **Niente dati superati nella skill.** Tolte le parti marcate SUPERATA, che venivano lette e

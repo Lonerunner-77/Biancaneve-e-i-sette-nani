@@ -55,7 +55,6 @@ I modelli stanno in `modelli/memoria/`. Dove sta ciascuno lo dice il deposito sc
 - ⛔ **Non si cancella niente.** Una decisione superata si marca **SUPERATA**; un file da sostituire si
   rinomina `SUPERATO GG-MM - <nome>` e poi si crea il nuovo con il nome di prima; nei documenti
   condivisi si aggiunge o si marca, mai si toglie.
-- **La regola è anche tecnica:** a DOTTO non si dà lo strumento del cestino o della cancellazione.
 - Prima di modificare si legge la versione attuale: altre sessioni ci scrivono.
 - Nel referto, **ogni file toccato** con nome e indirizzo, perché MAMMOLO possa rifare i passi.
 - **La cartella «da eliminare».** Ogni progetto ne ha una, nel deposito scelto. Ogni tanto, o su

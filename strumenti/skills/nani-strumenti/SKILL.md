@@ -6,13 +6,13 @@ license: "Proprietaria (vedi LICENSE); componenti di terzi con licenza MIT (vedi
 
 # nani-strumenti — la cassetta degli strumenti dei nani
 
-_Versione 1.2.0._
+_Versione 1.2.1._
 
 Undici strumenti per la squadra «Biancaneve e i sette nani», uno per file. Questo file è solo
 l'indice: le istruzioni stanno nei file della cartella `strumenti/`. **È la cassetta degli attrezzi dei
 nani:** la consiglia EOLO 🟡 nei mandati, e senza di lei MAMMOLO, BRONTOLO, GONGOLO, EOLO e PISOLO
 lavorano senza i loro strumenti. Costo: questo indice circa 1.600–1.900 token, poi solo il file dello
-strumento (1.400–7.300).
+strumento (1.400–7.200).
 
 Derivati da oh-my-claudecode (https://github.com/Yeachan-Heo/oh-my-claudecode), © 2025 Yeachan Heo,
 licenza MIT (testo in `LICENSE-OMC.txt`, in questa cartella). Tre strumenti (`nani-blast-radius`,

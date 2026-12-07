@@ -1,6 +1,6 @@
 # Brief — written by SNOW WHITE ⚪ for each dwarf she activates
 
-**In light tier the brief is a single line:** `HAPPY 🟠, light tier, expert in [topic]: [what to do] on [file]. Tools: [all fine / what is missing]. Done when: [criterion]. GOAL: [the one recorded by DOC].`
+**In light tier the brief is a single line:** `HAPPY 🟠, light tier, [operational / decision — hat: …], expert in [topic]: [what to do] on [file]. Tools: [all fine / what is missing]. Done when: [criterion]. GOAL: [the one recorded by DOC].`
 The full template below applies **from medium tier up**: copy the block and fill in every line. An
 empty line is a question the dwarf will ask later, once the work has stalled.
 
